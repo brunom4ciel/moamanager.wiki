@@ -7,19 +7,19 @@ Hardware:
 
     Linux Ubuntu or variant 
 
-        CPU: 2.0 GHz processor
+        CPU: 1.0 GHz processor
 
         1GB of RAM
 
-    Windows Windows 7, Windows 8, or Windows 10
+    Microsoft Windows 7, Windows 8, or Windows 10
 
-        CPU: 2.0 GHz processor
+        CPU: 1.0 GHz processor
 
         1GB of RAM
 
     Macintosh OS 10.10 or higher
 
-        Intel Core 2 Duo 2.0 Ghz
+        Intel Core 2 Duo 1.0 Ghz
 
         1GB of RAM
 
