@@ -6,17 +6,45 @@ Links to software downloads:
 * [Firefox Browser Download Site](http://www.mozilla.org/en-US/firefox/new/)
 * [MOA: Massive Online Analysis Download Site](https://moa.cms.waikato.ac.nz/downloads/)
 
+Step1: Installing MySQL on Ubuntu
 
-For Linux:
+sudo apt-get update
+
+sudo apt-get install mysql-server
+
+For fresh installations, you'll want to run the included security script. This changes some of the less secure default options for things like remote root logins and sample users. On older versions of MySQL, you needed to initialize the data directory manually as well, but this is done automatically now.
+
+Run the security script.
+
+mysql_secure_installation
+
+This will prompt you for the root password you created. You can press Y and then ENTER to accept the defaults for all the subsequent questions, with the exception of the one that asks if you'd like to change the root password - tip: Set password for 123. You set and don't have to change it now.
+
+
+This tutorial will explain how to install MySQL version 5.7 on a Ubuntu 16.04 server. However, if you're looking to update an existing MySQL installation to version 5.7, you can read this MySQL 5.7 update guide instead.
+
+Step2: Installing PHP 7.0 on Ubuntu
+
+Since PHP 7.0 comes as the default version starting with Ubuntu 16.04, all one has to do is run the commands below to install it.
+
 
 To install related PHP packages that are important to running dynamic PHP based applications with Apache2 Webserver support, run the commands below:
 
 
-sudo apt-get install python-software-properties
-sudo add-apt-repository ppa:ondrej/php-7.0
-sudo apt-get update
-sudo apt-get purge php5-fpm
-sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-cli php7.0-common php7.0-mbstring php7.0-gd php7.0-intl php7.0-xml php7.0-mysql php7.0-mcrypt php7.0-zip php7.0-curl
+sudo apt-get install python-software-properties<br>
+sudo add-apt-repository ppa:ondrej/php-7.0<br>
+
+***
+
+sudo apt-get update<br>
+
+***
+
+sudo apt-get purge php5-fpm<br>
+
+***
+
+sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-cli php7.0-common php7.0-mbstring php7.0-gd php7.0-intl php7.0-xml php7.0-mysql php7.0-mcrypt php7.0-zip php7.0-curl<br>
 
 
 
