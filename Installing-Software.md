@@ -8,15 +8,25 @@ Links to software downloads:
 
 Step1: Installing MySQL on Ubuntu
 
+***
+
 sudo apt-get update
 
+***
+
 sudo apt-get install mysql-server
+
+***
 
 For fresh installations, you'll want to run the included security script. This changes some of the less secure default options for things like remote root logins and sample users. On older versions of MySQL, you needed to initialize the data directory manually as well, but this is done automatically now.
 
 Run the security script.
 
+***
+
 mysql_secure_installation
+
+***
 
 This will prompt you for the root password you created. You can press Y and then ENTER to accept the defaults for all the subsequent questions, with the exception of the one that asks if you'd like to change the root password - tip: Set password for 123. You set and don't have to change it now.
 
