@@ -101,6 +101,8 @@ sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-cli php7.0-common php7.
 
 Step 6: Installing GCC 7.1 on Ubuntu
 
+***
+
 sudo apt-get update -y && \
 sudo apt-get upgrade -y && \
 sudo apt-get dist-upgrade -y && \
@@ -111,5 +113,7 @@ sudo apt-get install gcc-7 g++-7 -y && \
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7 && \
 sudo update-alternatives --config gcc
 
+***
+Mais informações em https://gcc.gnu.org/install/
 
 
