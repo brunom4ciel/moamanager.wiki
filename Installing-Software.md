@@ -141,9 +141,10 @@ modificar as permissões para 0777
 
 sudo cmod 0777 -R /var/www/moam/
 
-criar o diretório para os arquivos temporários.
+criar o diretório para os arquivos do MOAManager.
 
-sudo mkdir /var/www/moam/output/
+sudo mkdir /var/www/moam/app/
+
 criar o diretório para os arquivos temporários.
 
 sudo mkdir /var/www/moam/output/
