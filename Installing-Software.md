@@ -6,7 +6,7 @@ Links to software downloads:
 * [Java Download Site](https://java.com/en/download/)
 * [MOA: Massive Online Analysis Download Site](https://moa.cms.waikato.ac.nz/downloads/)
 * [Firefox Browser Download Site](http://www.mozilla.org/en-US/firefox/new/)
-* [GCC Download Site](https://gcc.gnu.org/install/download.html)
+* [GCC: GNU Compiler Collection Download Site](https://gcc.gnu.org/install/download.html)
 
 
 Step1: Installing Java on Ubuntu
