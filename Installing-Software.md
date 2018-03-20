@@ -113,13 +113,14 @@ This tutorial will explain how to install MySQL version 5.7 on a Ubuntu 16.04 se
 
 criar base de dados
 
-mysql -uroot -p123
+***
 
-mysql> create database moam;
-
-mysql> quit
+mysql -uroot -p123 -e "create database moam"
+***
 
 mysql -uroot -p123 moam < /var/www/html/moam/app/install/dump-moam.sql
+
+***
 
 
 Step 5: Installing PHP 7.0 on Ubuntu
@@ -204,4 +205,35 @@ sudo mkdir /var/www/moam/workspace/
 
 
 
+Step 8: Installing MOA on Ubuntu
+
+Crie um diretório em -> /opt/ chamado moa -> /opt/moa/
+
+sudo mkdir /opt/moa/
+
+modificar as permissões para 0777
+
+sudo chmod 0777 -R /opt/moam/
+
+crie o diretório bin
+
+sudo mkdir /opt/bin/
+
+cole o arquivo moa.jar dentro desse diretório.
+
+crie o diretório lib
+
+sudo mkdir /opt/moa/lib
+
+cole as bibliotecas .jar dentro desse diretório.
+
+crie o diretório datasets
+
+sudo mkdir /opt/datasets
+
+cole os datasets .arff dentro desse diretório.
+
+modifique as permissões para 0777
+
+sudo chmod 0777 -R /opt/moam/
 
