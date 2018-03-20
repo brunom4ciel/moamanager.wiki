@@ -75,6 +75,18 @@ This will prompt you for the root password you created. You can press Y and then
 
 This tutorial will explain how to install MySQL version 5.7 on a Ubuntu 16.04 server. However, if you're looking to update an existing MySQL installation to version 5.7, you can read this MySQL 5.7 update guide instead.
 
+
+criar base de dados
+
+mysql -uroot -p123
+
+mysql> create database moam;
+
+mysql> quit
+
+mysql -uroot -p123 moam < dump-moam.sql
+
+
 Step 5: Installing PHP 7.0 on Ubuntu
 
 Since PHP 7.0 comes as the default version starting with Ubuntu 16.04, all one has to do is run the commands below to install it.
