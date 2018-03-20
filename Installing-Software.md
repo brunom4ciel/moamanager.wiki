@@ -3,7 +3,7 @@ Links to software downloads:
 * [Apache 2 Web Server Download Site](https://httpd.apache.org/download.cgi)
 * [MySQL Community Server Download Site](https://dev.mysql.com/downloads/mysql/)  
 * [PHP 7 Download Site](http://php.net/downloads.php)
-* [Java](https://java.com/en/download/)
+* [Java Download Site](https://java.com/en/download/)
 * [MOA: Massive Online Analysis Download Site](https://moa.cms.waikato.ac.nz/downloads/)
 * [Firefox Browser Download Site](http://www.mozilla.org/en-US/firefox/new/)
 
@@ -94,6 +94,21 @@ sudo apt-get purge php5-fpm<br>
 ***
 
 sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-cli php7.0-common php7.0-mbstring php7.0-gd php7.0-intl php7.0-xml php7.0-mysql php7.0-mcrypt php7.0-zip php7.0-curl<br>
+
+***
+
+
+Step 6: Installing GCC 7.1 on Ubuntu
+
+sudo apt-get update -y && \
+sudo apt-get upgrade -y && \
+sudo apt-get dist-upgrade -y && \
+sudo apt-get install build-essential software-properties-common -y && \
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
+sudo apt-get update -y && \
+sudo apt-get install gcc-7 g++-7 -y && \
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7 && \
+sudo update-alternatives --config gcc
 
 
 
