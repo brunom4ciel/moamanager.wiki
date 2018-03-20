@@ -5,6 +5,7 @@ Links to software downloads:
 * [PHP 7 - Download Site](http://php.net/downloads.php)
 * [Java - Download Site](https://java.com/en/download/)
 * [MOA: Massive Online Analysis - Download Site](https://moa.cms.waikato.ac.nz/downloads/)
+* [InterleavedPrequential 2 - Download Site](https://httpd.apache.org/download.cgi)
 * [Firefox Browser - Download Site](http://www.mozilla.org/en-US/firefox/new/)
 * [GCC: GNU Compiler Collection - Download Site](https://gcc.gnu.org/install/download.html)
 * [Boost portable C++ source libraries - Download Site](http://www.boost.org/)
