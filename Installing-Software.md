@@ -119,7 +119,7 @@ mysql> create database moam;
 
 mysql> quit
 
-mysql -uroot -p123 moam < dump-moam.sql
+mysql -uroot -p123 moam < /var/www/html/moam/app/install/dump-moam.sql
 
 
 Step 5: Installing PHP 7.0 on Ubuntu
