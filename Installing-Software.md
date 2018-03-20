@@ -40,6 +40,36 @@ Step 2: Installing Apache2 on Ubuntu
 sudo apt-get install apache2
 
 ***
+edit file /etc/apache2/sites-enabled/000-default.conf
+
+***
+
+sudo nano /etc/apache2/sites-enabled/000-default.conf
+***
+Acrescente as seguintes linhas
+
+php_value upload_max_filesize 100M
+php_value post_max_size 200M
+php_value memory_limit 512M
+
+Deve ficar algo próximo a isso:
+
+<VirtualHost *:80>
+
+	ServerAdmin webmaster@localhost
+	DocumentRoot /var/www/html
+
+	ErrorLog ${APACHE_LOG_DIR}/error.log
+	CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+php_value upload_max_filesize 100M
+php_value post_max_size 200M
+php_value memory_limit 512M
+
+</VirtualHost>
+
+sudo service apache2 restart
+
 
 Step 3: Installing cURL on Ubuntu
 
