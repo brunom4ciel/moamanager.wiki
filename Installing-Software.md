@@ -180,17 +180,19 @@ g++ friedman_run.cpp -std=c++11 -o3 -o friedman_run
 
 Step 8: Installing MOAManager on Ubuntu
 
-Em /var/www/html/ criar um diretório chamado moam -> /var/www/moam/
+Em /var/www/html/ crie um diretório chamado moam -> /var/www/moam/
 
 sudo mkdir /var/www/moam
 
 modificar as permissões para 0777
 
-sudo cmod 0777 -R /var/www/moam/
+sudo chmod 0777 -R /var/www/moam/
 
 criar o diretório para os arquivos do MOAManager.
 
 sudo mkdir /var/www/moam/app/
+
+cole os arquivos do moa dentro desse diretório.
 
 criar o diretório para os arquivos temporários.
 
