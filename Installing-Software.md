@@ -143,11 +143,14 @@ sudo cmod 0777 -R /var/www/moam/
 
 criar o diretório para os arquivos temporários.
 
-sudo mkdir /var/www/output/
+sudo mkdir /var/www/moam/output/
+criar o diretório para os arquivos temporários.
+
+sudo mkdir /var/www/moam/output/
 
 criar o diretório para os arquivos de usuários.
 
-sudo mkdir /var/www/workspace/
+sudo mkdir /var/www/moam/workspace/
 
 
 
