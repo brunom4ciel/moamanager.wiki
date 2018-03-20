@@ -26,7 +26,7 @@ Para definir outra versão utilize o comando<br>
 sudo update-alternatives --config java
 
 ***
-
+Mais detalhes sobre a instalação do Java podem ser encontrados em https://www.digitalocean.com/community/tutorials/como-instalar-o-java-com-apt-get-no-ubuntu-16-04-pt
 
 
 
@@ -44,9 +44,7 @@ sudo apt-get install mysql-server
 
 ***
 
-For fresh installations, you'll want to run the included security script. This changes some of the less secure default options for things like remote root logins and sample users. On older versions of MySQL, you needed to initialize the data directory manually as well, but this is done automatically now.
-
-Run the security script.
+For fresh installations, you'll want to run the included security script. This changes some of the less secure default options for things like remote root logins and sample users. On older versions of MySQL, you needed to initialize the data directory manually as well, but this is done automatically now. Run the security script.
 
 ***
 
