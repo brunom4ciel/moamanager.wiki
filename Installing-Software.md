@@ -6,7 +6,33 @@ Links to software downloads:
 * [Firefox Browser Download Site](http://www.mozilla.org/en-US/firefox/new/)
 * [MOA: Massive Online Analysis Download Site](https://moa.cms.waikato.ac.nz/downloads/)
 
-Step1: Installing MySQL on Ubuntu
+
+
+Step1: Installing Java on Ubuntu
+
+***
+sudo apt-get install ppa-purge -y<br>
+sudo apt-get install python-software-properties<br>
+sudo add-apt-repository ppa:webupd8team/java<br>
+sudo apt-get update<br>
+sudo apt-get install oracle-java8-installer<br>
+sudo apt-get install oracle-java8-set-default<br>
+
+***
+Para definir outra versão utilize o comando<br>
+
+***
+
+sudo update-alternatives --config java
+
+***
+
+
+
+
+
+
+Step 2: Installing MySQL on Ubuntu
 
 ***
 
@@ -33,7 +59,7 @@ This will prompt you for the root password you created. You can press Y and then
 
 This tutorial will explain how to install MySQL version 5.7 on a Ubuntu 16.04 server. However, if you're looking to update an existing MySQL installation to version 5.7, you can read this MySQL 5.7 update guide instead.
 
-Step2: Installing PHP 7.0 on Ubuntu
+Step 3: Installing PHP 7.0 on Ubuntu
 
 Since PHP 7.0 comes as the default version starting with Ubuntu 16.04, all one has to do is run the commands below to install it.
 
