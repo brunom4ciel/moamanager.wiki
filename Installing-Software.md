@@ -7,7 +7,7 @@ Links to software downloads:
 * [MOA: Massive Online Analysis Download Site](https://moa.cms.waikato.ac.nz/downloads/)
 * [Firefox Browser Download Site](http://www.mozilla.org/en-US/firefox/new/)
 * [GCC: GNU Compiler Collection Download Site](https://gcc.gnu.org/install/download.html)
-
+* [MOAManager Download Site](https://github.com/brunom4ciel/moamanager/)
 
 Step1: Installing Java on Ubuntu
 
@@ -116,4 +116,5 @@ sudo update-alternatives --config gcc
 ***
 Mais informações em https://gcc.gnu.org/install/
 
+Step 7: Installing MOAManager on Ubuntu
 
