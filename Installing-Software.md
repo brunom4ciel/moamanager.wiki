@@ -117,5 +117,18 @@ sudo update-alternatives --config gcc
 ***
 Mais informações em https://gcc.gnu.org/install/
 
-Step 7: Installing MOAManager on Ubuntu
+
+Step 7: Installing Boost on Ubuntu
+
+***
+
+sudo apt-get install libboost-all-dev
+
+***
+
+g++ friedman_run.cpp -std=c++11 -o3 -o friedman_run
+
+
+
+Step 8: Installing MOAManager on Ubuntu
 
