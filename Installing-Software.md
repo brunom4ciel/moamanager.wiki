@@ -30,6 +30,9 @@ Mais detalhes sobre a instalação do Java podem ser encontrados em https://www.
 
 
 
+Step 2: Installing Apache2 on Ubuntu
+
+sudo apt-get install apache2
 
 
 Step 2: Installing MySQL on Ubuntu
