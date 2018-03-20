@@ -75,7 +75,7 @@ php_value memory_limit 512M
 sudo service apache2 restart
 
 
-Step 3: Installing cURL on Ubuntu
+# Installing cURL on Ubuntu
 
 ***
 
@@ -84,7 +84,7 @@ sudo apt-get install curl
 ***
 
 
-Step 4: Installing MySQL on Ubuntu
+# Installing MySQL on Ubuntu
 
 ***
 
@@ -122,7 +122,7 @@ mysql -uroot -p123 moam < /var/www/html/moam/app/install/dump-moam.sql
 ***
 
 
-Step 5: Installing PHP 7.0 on Ubuntu
+# Installing PHP 7.0 on Ubuntu
 
 Since PHP 7.0 comes as the default version starting with Ubuntu 16.04, all one has to do is run the commands below to install it.
 
@@ -148,7 +148,7 @@ sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-cli php7.0-common php7.
 ***
 
 
-Step 6: Installing GCC 7.1 on Ubuntu
+# Installing GCC 7.1 on Ubuntu
 
 ***
 
@@ -166,7 +166,7 @@ sudo update-alternatives --config gcc
 Mais informações em https://gcc.gnu.org/install/
 
 
-Step 7: Installing Boost on Ubuntu
+# Installing Boost on Ubuntu
 
 ***
 
@@ -178,7 +178,7 @@ g++ friedman_run.cpp -std=c++11 -o3 -o friedman_run
 
 
 
-Step 8: Installing MOAManager on Ubuntu
+# Installing MOAManager on Ubuntu
 
 Em /var/www/html/ crie um diretório chamado moam -> /var/www/moam/
 
@@ -204,7 +204,7 @@ sudo mkdir /var/www/moam/workspace/
 
 
 
-Step 8: Installing MOA on Ubuntu
+# Installing MOA on Ubuntu
 
 Crie um diretório em -> /opt/ chamado moa -> /opt/moa/
 
