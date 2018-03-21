@@ -10,6 +10,11 @@ Links to software dependencies downloads:
 * [MOAManager - Download Site](https://github.com/brunom4ciel/moamanager/)
 * [Firefox Browser - Download Site](http://www.mozilla.org/en-US/firefox/new/)
 
+# Steps for installation and configuration.
+
+
+
+
 # Installing Java on Ubuntu
 
 ***
