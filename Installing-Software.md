@@ -18,21 +18,18 @@ Links to software dependencies downloads:
 # Installing Java on Ubuntu
 
 ***
-sudo apt-get install ppa-purge -y<br>
-sudo apt-get install python-software-properties<br>
-sudo add-apt-repository ppa:webupd8team/java<br>
-sudo apt-get update<br>
-sudo apt-get install oracle-java8-installer<br>
-sudo apt-get install oracle-java8-set-default<br>
+`sudo apt-get install ppa-purge -y`<br>
+`sudo apt-get install python-software-properties`<br>
+`sudo add-apt-repository ppa:webupd8team/java`<br>
+`sudo apt-get update`<br>
+`sudo apt-get install oracle-java8-installer`<br>
+`sudo apt-get install oracle-java8-set-default`<br>
 
 ***
-To define another versions use the command<br>
+To define another versions use the command:<br>
 
-***
+`sudo update-alternatives --config java`
 
-sudo update-alternatives --config java
-
-***
 More informations about Java installation can be found at: https://www.digitalocean.com/community/tutorials/como-instalar-o-java-com-apt-get-no-ubuntu-16-04-pt
 
 
@@ -40,17 +37,15 @@ More informations about Java installation can be found at: https://www.digitaloc
 # Installing Apache2 on Ubuntu
 
 ***
+Install apache2:
 
-sudo apt-get install apache2
+`sudo apt-get install apache2`<br>
 
-***
-edit file /etc/apache2/sites-enabled/000-default.conf
+edit file /etc/apache2/sites-enabled/000-default.conf:<br>
 
-***
+`sudo nano /etc/apache2/sites-enabled/000-default.conf`<br>
 
-sudo nano /etc/apache2/sites-enabled/000-default.conf
-***
-Add the following lines
+Add the following lines:
 
 php_value upload_max_filesize 100M
 
