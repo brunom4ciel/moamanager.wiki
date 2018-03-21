@@ -26,14 +26,14 @@ sudo apt-get install oracle-java8-installer<br>
 sudo apt-get install oracle-java8-set-default<br>
 
 ***
-Para definir outra versão utilize o comando<br>
+To define another versions use the command<br>
 
 ***
 
 sudo update-alternatives --config java
 
 ***
-Mais detalhes sobre a instalação do Java podem ser encontrados em https://www.digitalocean.com/community/tutorials/como-instalar-o-java-com-apt-get-no-ubuntu-16-04-pt
+More informations about Java installation can be found at: https://www.digitalocean.com/community/tutorials/como-instalar-o-java-com-apt-get-no-ubuntu-16-04-pt
 
 
 
@@ -50,7 +50,7 @@ edit file /etc/apache2/sites-enabled/000-default.conf
 
 sudo nano /etc/apache2/sites-enabled/000-default.conf
 ***
-Acrescente as seguintes linhas
+Add the following lines
 
 php_value upload_max_filesize 100M
 
@@ -115,7 +115,7 @@ This will prompt you for the root password you created. You can press Y and then
 This tutorial will explain how to install MySQL version 5.7 on a Ubuntu 16.04 server. However, if you're looking to update an existing MySQL installation to version 5.7, you can read this MySQL 5.7 update guide instead.
 
 
-criar base de dados
+Database creation
 
 ***
 
@@ -168,7 +168,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /u
 sudo update-alternatives --config gcc
 
 ***
-Mais informações em https://gcc.gnu.org/install/
+More information at https://gcc.gnu.org/install/
 
 
 # Installing Boost on Ubuntu
@@ -185,25 +185,25 @@ g++ friedman_run.cpp -std=c++11 -o3 -o friedman_run
 
 # Installing MOAManager on Ubuntu
 
-Em /var/www/html/ crie um diretório chamado moam -> /var/www/moam/
+In /var/www/html/ create a directory named moam -> /var/www/moam/
 
 sudo mkdir /var/www/moam
 
-modificar as permissões para 0777
+modify permissions for 0777
 
 sudo chmod 0777 -R /var/www/moam/
 
-criar o diretório para os arquivos do MOAManager.
+create directory for MOAManager files.
 
 sudo mkdir /var/www/moam/app/
 
-cole os arquivos do moa dentro desse diretório.
+paste the MOA files into this directory.
 
-criar o diretório para os arquivos temporários.
+create directory to temp files.
 
 sudo mkdir /var/www/moam/output/
 
-criar o diretório para os arquivos de usuários.
+create directory to users files
 
 sudo mkdir /var/www/moam/workspace/
 
@@ -211,33 +211,33 @@ sudo mkdir /var/www/moam/workspace/
 
 # Installing MOA on Ubuntu
 
-Crie um diretório em -> /opt/ chamado moa -> /opt/moa/
+Create a directory in -> /opt/ named moa -> /opt/moa
 
 sudo mkdir /opt/moa/
 
-modificar as permissões para 0777
+modify permissions for 0777
 
 sudo chmod 0777 -R /opt/moam/
 
-crie o diretório bin
+create bin directory
 
 sudo mkdir /opt/bin/
 
-cole o arquivo moa.jar dentro desse diretório.
+paste the moa.jar files into this directory.
 
-crie o diretório lib
+create lib directory
 
 sudo mkdir /opt/moa/lib
 
-cole as bibliotecas .jar dentro desse diretório.
+paste the .jar libs into this directory.
 
-crie o diretório datasets
+create the datasets directory
 
 sudo mkdir /opt/datasets
 
-cole os datasets .arff dentro desse diretório.
+paste the .arff files into this directory.
 
-modifique as permissões para 0777
+change permissions for 0777
 
 sudo chmod 0777 -R /opt/moam/
 
