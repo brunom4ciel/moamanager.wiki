@@ -15,7 +15,6 @@
 * [Trash](#trash)
 * [Backup](#backup)
 
-
 ## Register<a name="register"></a>
 ![Register](https://image.ibb.co/kRkxaS/register.png)
 ***
