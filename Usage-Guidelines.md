@@ -29,8 +29,28 @@
 ![System Monitor](https://image.ibb.co/gsgH9n/monitor.png)
 ***
 ## File Manager<a name="file"></a>
-
 ![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
+
+File Manager is a file manager. Easily view scripts, compress ZIP file, documents and more.
+
+FEATURES
+- Integrated Script Reader
+- Integrated Script Creator
+- Supports documents
+- Integrated Script Running
+- Copy, move and zip multiple files
+- Transfer files from your PC/Mac using upload
+- Create and extract ZIP files
+- Delete and restore files
+* * Move a file to the trash - To remove a file from your Drive, put it in your trash. The file will stay there until you empty your trash. When you put a file in the trash.
+* * Empty your trash - You can permanently delete an individual file or empty your entire trash.
+* * Recover a file from the trash - If there’s a file in your trash you want to keep, put it back in "My Workspace.".
+- Support backup files
+- Statistical tests:  Friedman
+
+
+
+
 ***
 ## Script Manager<a name="script_manager"></a>
 ![Script Manager](https://image.ibb.co/mxFc9n/script_manager.png)
