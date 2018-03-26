@@ -1,5 +1,7 @@
 # Features
 
+* [Register](#register)
+* [Password Reset](#reset)
 * [Log in](#login)
 * [System Monitor](#monitor)
 * [File Manager](#file)
@@ -14,6 +16,12 @@
 * [Backup](#backup)
 
 
+## Register<a name="register"></a>
+![Register](https://image.ibb.co/kRkxaS/register.png)
+***
+## Password Reset<a name="reset"></a>
+![Password Reset](https://image.ibb.co/eNiHaS/password_reset.png)
+***
 ## Log in<a name="login"></a>
 ![login](https://image.ibb.co/cOBdFS/login.png)
 ***
