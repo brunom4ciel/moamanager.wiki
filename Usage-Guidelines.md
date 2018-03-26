@@ -1,4 +1,4 @@
-Usage Guidelines
+# Features
 
 * [Log in](#login)
 * [System Monitor](#monitor)
@@ -12,11 +12,6 @@ Usage Guidelines
 * [Trash](#trash)
 * [Backup](#backup)
 
-
-
-
-
-* Statistical Tests
 
 ## Log in<a name="login"></a>
 ![login](https://image.ibb.co/cOBdFS/login.png)
@@ -33,14 +28,14 @@ Usage Guidelines
 ## Script Creator<a name="creator"></a>
 ![Script Creator](https://image.ibb.co/b7tKN7/script_creator.png)
 ***
-##Task Report<a name="report"></a>
+## Task Report<a name="report"></a>
 ![Task Report](https://image.ibb.co/kgneN7/task_report.png)
 ***
 ## Task Initializer<a name="initializer"></a>
 ![Task Initializer](https://image.ibb.co/iLqAUn/task_initializer.png)
 ***
-## Data Extract - export Text<a name="extract"></a>
-![Data Extract - export Text](https://image.ibb.co/mn88FS/data_extraction_txt.png)
+## Data Extract<a name="extract"></a>
+![Data Extract](https://image.ibb.co/i3n2aS/data_extraction.png)
 ***
 ## Statistical Tests<a name="statistical"></a>
 ![Statistical Tests](https://image.ibb.co/cFaxaS/statistical_tests.png)
