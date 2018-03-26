@@ -41,9 +41,6 @@ FEATURES
 - Transfer files from your PC/Mac using upload
 - Create and extract ZIP files
 - Delete and restore files
-* * Move a file to the trash - To remove a file from your Drive, put it in your trash. The file will stay there until you empty your trash. When you put a file in the trash.
-* * Empty your trash - You can permanently delete an individual file or empty your entire trash.
-* * Recover a file from the trash - If there’s a file in your trash you want to keep, put it back in "My Workspace.".
 - Support backup files
 - Statistical tests:  Friedman
 
@@ -71,13 +68,17 @@ FEATURES
 ***
 ## Trash<a name="trash"></a>
 ![Trash](https://image.ibb.co/f5EFvS/trash.png)
+
+* Move a file to the trash - To remove a file from your Drive, put it in your trash. The file will stay there until you empty your trash. When you put a file in the trash.
+* Empty your trash - You can permanently delete an individual file or empty your entire trash.
+* Recover a file from the trash - If there’s a file in your trash you want to keep, put it back in "My Workspace.".
+
 ***
 ## Backup<a name="backup"></a>
 ![Backup](https://image.ibb.co/cGFNaS/backup.png)
+
+An Backup manager with simple user interface and with all the essential functionalities for a home or regular office user. It contains two modes, first for folders and a second one for files.
+
 ***
-
-++
-
-
 
 
