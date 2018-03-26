@@ -1,57 +1,59 @@
 Usage Guidelines
 
-* Log in
-* Backup
-* Trash
-* Data Extract - export Text
-* Data Extract - export HTML
-* Data Extraction
-* Task Report
-* Script Creator
-* Script Manager
-* File Manager
-* System Monitor
+* [Log in](#login)
+* [System Monitor](#monitor)
+* [File Manager](#file)
+* [Script Manager](#script_manager)
+* [Script Creator](#creator)
+* [Task Initializer](#initializer)
+* [Task Report](#report)
+* [Data Extraction](#extract)
+* [Statistical](#statistical)
+* [Trash](#trash)
+* [Backup](#backup)
+
+
+
+
+
 * Statistical Tests
 
-Log in
+## Log in<a name="login"></a>
 ![login](https://image.ibb.co/cOBdFS/login.png)
-
 ***
-Backup
-![Backup](https://image.ibb.co/cGFNaS/backup.png)
-***
-Trash
-![Trash](https://image.ibb.co/f5EFvS/trash.png)
-***
-Data Extract - export Text
-![Data Extract - export Text](https://image.ibb.co/mn88FS/data_extraction_txt.png)
-***
-
-![Data Extract - export HTML](https://image.ibb.co/iN4R27/data_extraction_html.png)
-***
-
-![Data Extraction](https://image.ibb.co/i3n2aS/data_extraction.png)
-***
-
-![Task Report](https://image.ibb.co/kgneN7/task_report.png)
-***
-
-![Task Initializer](https://image.ibb.co/iLqAUn/task_initializer.png)
-***
-
-![Script Creator](https://image.ibb.co/b7tKN7/script_creator.png)
-***
-
-![Script Manager](https://image.ibb.co/mxFc9n/script_manager.png)
-***
-
-![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
-***
-
+## System Monitor<a name="monitor"></a>
 ![System Monitor](https://image.ibb.co/gsgH9n/monitor.png)
 ***
-
+## File Manager<a name="file"></a>
+![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
+***
+## Script Manager<a name="script_manager"></a>
+![Script Manager](https://image.ibb.co/mxFc9n/script_manager.png)
+***
+## Script Creator<a name="creator"></a>
+![Script Creator](https://image.ibb.co/b7tKN7/script_creator.png)
+***
+##Task Report<a name="report"></a>
+![Task Report](https://image.ibb.co/kgneN7/task_report.png)
+***
+## Task Initializer<a name="initializer"></a>
+![Task Initializer](https://image.ibb.co/iLqAUn/task_initializer.png)
+***
+## Data Extract - export Text<a name="extract"></a>
+![Data Extract - export Text](https://image.ibb.co/mn88FS/data_extraction_txt.png)
+***
+## Statistical Tests<a name="statistical"></a>
 ![Statistical Tests](https://image.ibb.co/cFaxaS/statistical_tests.png)
 ***
+## Trash<a name="trash"></a>
+![Trash](https://image.ibb.co/f5EFvS/trash.png)
+***
+## Backup<a name="backup"></a>
+![Backup](https://image.ibb.co/cGFNaS/backup.png)
+***
+
+
+
+
 
 
