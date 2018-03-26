@@ -48,9 +48,6 @@ FEATURES
 - Support backup files
 - Statistical tests:  Friedman
 
-
-
-
 ***
 ## Script Manager<a name="script_manager"></a>
 ![Script Manager](https://image.ibb.co/mxFc9n/script_manager.png)
