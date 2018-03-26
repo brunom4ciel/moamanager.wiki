@@ -7,6 +7,7 @@
 * [Script Creator](#creator)
 * [Task Initializer](#initializer)
 * [Task Report](#report)
+* [Task Manager](#task_manager)
 * [Data Extraction](#extract)
 * [Statistical](#statistical)
 * [Trash](#trash)
@@ -28,11 +29,14 @@
 ## Script Creator<a name="creator"></a>
 ![Script Creator](https://image.ibb.co/b7tKN7/script_creator.png)
 ***
+## Task Initializer<a name="initializer"></a>
+![Task Initializer](https://image.ibb.co/iLqAUn/task_initializer.png)
+***
 ## Task Report<a name="report"></a>
 ![Task Report](https://image.ibb.co/kgneN7/task_report.png)
 ***
-## Task Initializer<a name="initializer"></a>
-![Task Initializer](https://image.ibb.co/iLqAUn/task_initializer.png)
+## Task Manager<a name="task_manager"></a>
+![Task Manager](https://image.ibb.co/gb4th7/task_manager.png)
 ***
 ## Data Extract<a name="extract"></a>
 ![Data Extract](https://image.ibb.co/i3n2aS/data_extraction.png)
