@@ -29,6 +29,7 @@
 ![System Monitor](https://image.ibb.co/gsgH9n/monitor.png)
 ***
 ## File Manager<a name="file"></a>
+
 ![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
 ***
 ## Script Manager<a name="script_manager"></a>
@@ -59,7 +60,7 @@
 ![Backup](https://image.ibb.co/cGFNaS/backup.png)
 ***
 
-
+++
 
 
 
