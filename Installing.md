@@ -1,3 +1,16 @@
+# Installing MOAManager
+
+> [Distributions](ss)<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;[Mac OS X]()<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;[Unix (and Unix-like)]()<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;[Windows]()<br>
+> [Required packages]()<br>
+> [Installing MOAManager]()<br>
+> [Setting environment]() <br>
+> [Checking the installed]()<br>
+
+
+
 Links to software dependencies downloads:
 
 * [Apache 2 Web Server - Download Site](https://httpd.apache.org/download.cgi)
