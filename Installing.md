@@ -74,3 +74,4 @@ Decompress all files from Friedman-test in /opt/moamanager/friedman-test
 
 Open http://localhost/moamanager/  in browser. If installed without problems, should appearance the welcome page.
 
+![image](https://image.ibb.co/cjNDKn/Screen_Shot_2018_03_27_at_12_26_46.png)
