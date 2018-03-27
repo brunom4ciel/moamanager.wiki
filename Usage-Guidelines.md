@@ -26,6 +26,7 @@
 ***
 ## System Monitor<a name="monitor"></a>
 ![System Monitor](https://image.ibb.co/gsgH9n/monitor.png)
+Taking into account the possibility of more than one user sharing resources from the same machine, it is possible to see the availability in a visual way. Thus, MOAManager provides information related to memory, CPU, and hard drive usage to help the user in choosing the most appropriate set up of resources for the experiments, e.g. the number of threads.
 ***
 ## File Manager<a name="file"></a>
 ![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
