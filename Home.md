@@ -2,7 +2,7 @@
 
 This site aims to be a comprehensive guide to MOAManager. We’ll cover topics such as getting your MOAManager up and running, creating and managing your Scripts, customizing the way running, and give you some advice on participating in the future development of MOAManager itself.
 
-## Platform features
+## Tool features
 
 **Repetitions to calculate confidence intervals:** in addition to the generation of MOA commands (previous item), MOAManager offers the option to repeat them _n_ times, varying the seeds of the datasets, automatically calculating the confidence intervals of accuracy, memory usage, and run-time of each script. 
 It is important to note that this option is only available for artificial datasets.
