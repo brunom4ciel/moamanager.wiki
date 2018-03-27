@@ -82,9 +82,9 @@ Memory: The amount of memory used in bytes per second (Bytes / s). If the number
 
 * Decimal Separator: from this functionality, it is possible to define which decimal separator to use in the data (e.g., point[.] or comma[,]).
 
-* Result Data: defines the format in which data output will be displayed (HTML, TXT, or LaTeX).
+* Result Data: defines the format in which data output will be displayed in the browser (HTML, TXT, or LaTeX).
 
-* Export File: 
+* Export File: defines the format for outputs to be saved in a file. The last two options (Save in file and Overwrite existing file), if selected, save the file to the location where the MOAManager is running (e.g., on a remote server).
 ***
 ## Statistical Tests<a name="statistical"></a>
 ![Statistical Tests](https://image.ibb.co/cFaxaS/statistical_tests.png)
