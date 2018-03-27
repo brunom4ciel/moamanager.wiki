@@ -36,7 +36,7 @@ Decompress all files from linux-x86-install.tar.gz in /home/[user folder]/moaman
 > cd /home/[user folder]/moamanager/<br>
 > sudo sh install-setup.sh
 
-## Environment
+## Setting environment
 <a name="environment"></a>
 
 Required directory and permission 0777:<br>
