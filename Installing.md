@@ -1,4 +1,4 @@
-> # Installing MOAManager
+> # Table of Contents
 > [Distributions](#distributions)<br>
 > [Required packages](#required)<br>
 > [Installing MOAManager](#install)<br>
