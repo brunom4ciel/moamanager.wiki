@@ -30,4 +30,34 @@ Documentation is an important part of software engineering. Types of documentati
 
 ## Requirements
 
+| Feature priority | Id. Feature | Feature                            | Description                                                                             |
+|------------------|---------|------------------------------------|-----------------------------------------------------------------------------------------|
+| critical         | F1      | Execute Scripts                    | Allow to execute batch of algorithms on the MOA                                         |
+|                  | F2      | Run processes in parallel          | Allow running parallel processes of the MOA                                             |
+|                  | F3      | Generate Scripts                   | Allow to automatically generate parameter customizations for MOA algorithms             |
+|                  | F4      | Extract, combine, and view results | Allow to extract and display metrics provided as a result of executing algorithm on MOA |
+|                  | F5      | Multiple users                     | Allows multiple users to use the system                                                 |
+|                  | F6      | Multiple versions of MOA           | Allows users to manage multiple versions of MOA                                         |
+|                  | F7      | Pause or restart experiments       | Allows you to pause the experiment and continue from where you left off.                |
+| important        | F8      | Manage directories and files       | Lets you manage files and directories                                                   |
+|                  | F9      | Manage Scripts                     | Lets you manage scripts using directories and documents                                 |
+|                  | F10     | Manage Backups                     | Allows you to compress directories and files or unzip zip file                          |
+|                  | F11     | Manage trash                       | Lets you manage directories or files moved to the trash                                 |
+|                  | F12     | Statistical tests                  | Allows you to perform statistical tests                                                 |
+|                  | F13     | Audit of results                   | Allows to audit the experiments                                                         |
+| userful          | F14     | Manage real databases              | Allows the administrator to send new real databases                                     |
+|                  | F15     | Manage users                       | Lets you manage users                                                                   |
+|                  | F16     | Create user                        | Allows you to create new users                                                          |
+|                  | F17     | Recover user password              | Allows you to create a new password                                                     |
+|                  | F18     | View Computer Resources            | Allows you to view real-time computer resources: cpu, ram, and storage                  |
+|                  | F19     | View processes - top 10            | Allows you to view ten processes - the ones that are most consuming hardware resources  |
 
+
+
+
+
+
+
+
+
+ 
