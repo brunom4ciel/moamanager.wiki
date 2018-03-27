@@ -26,7 +26,7 @@
 ***
 ## System Monitor<a name="monitor"></a>
 ![System Monitor](https://image.ibb.co/gsgH9n/monitor.png)
-Taking into account the possibility of more than one user sharing resources from the same machine, it is possible to see the availability in a visual way. Thus, MOAManager provides information related to memory, CPU, and hard drive usage to help the user in choosing the most appropriate set up of resources for the experiments, e.g. the number of threads.
+Taking into account the possibility of more than one user sharing resources from the same machine, it is possible to see its availability in a visual way. Thus, MOAManager provides information related to memory, CPU, and hard drive usage to help the user in choosing the most appropriate set up of resources for the experiments, e.g. the number of threads.
 ***
 ## File Manager<a name="file"></a>
 ![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
@@ -63,6 +63,28 @@ FEATURES
 ***
 ## Data Extract<a name="extract"></a>
 ![Data Extract](https://image.ibb.co/i3n2aS/data_extraction.png)
+Once the experiments have been processed, it is possible to extract various information from the output files in **Data Extraction**. In this way, the available options are:
+
+* Accuracy: corresponds to the average hit of the method being evaluated. This average is estimated from the selected evaluation metric (TestThenTrain or Prequential). It is important to note that since the amount of repetitions has been defined to be greater than or equal to 1 (see "Script Creator"), the output of accuracy will be the final average of the repetitions (average of averages).
+
+Timer: corresponds to the runtime (in seconds) required to process the method being evaluated. 
+Memory: The amount of memory used in bytes per second (Bytes / s). If the number of repetitions is greater than or equal to 1, the timer output will be the average of the times for each repetition.
+
+Memory: corresponds to the amount of memory used in bytes per second (Bytes/sec). If the number of repetitions is greater than or equal to 1, the memory output will be the average of the values of each repetition.
+
+TP+FN+Others: returns, in a same line, the distance between the exact point of the drift and the detection of the method (in instances); the number of false negatives (FN), false positives (FP), true negatives (TN), and true positives (TP); precision; recall; MCC; and F1. If the number of repetitions defined is greater than or equal to 1, the drift distance will be the average of the distances. The FN, FP, TN and TP will be the sum of the detections of each repetition, with the other metrics (precision, recall, etc.) calculated from these sums.
+
+Dist, FN, FP, TN, TP, Precision, Recall, MCC and F1: returns, individually, each of the features presented in the previous item. These individual options have been added to allow greater flexibility for the user in the data output.
+
+Confidence Interval: in the case where the number of repetitions of Accuracy, Timer and Memory is greater than or equal to 1, by checking this option, the final averages of these results will be accompanied by their respective intervals, with 95% confidence.
+
+Breaking Line(s): 
+
+Decimal Separator: from this functionality, it is possible to define which decimal separator to use in the data (e.g., point[.] or comma[,]).
+
+Result Data: defines the format in which data output will be displayed (HTML, TXT, or LaTeX).
+
+Export File: 
 ***
 ## Statistical Tests<a name="statistical"></a>
 ![Statistical Tests](https://image.ibb.co/cFaxaS/statistical_tests.png)
