@@ -1,6 +1,6 @@
 # Quick Links
 * [Home](https://github.com/brunom4ciel/moamanager/wiki)
 * [Install](https://github.com/brunom4ciel/moamanager/wiki/Installing)
-* [Guide](http://google.com)
+* [Guide](https://github.com/brunom4ciel/moamanager/wiki/Usage-Guidelines)
 * [Docs](http://google.com)
 * [Development](http://google.com)
