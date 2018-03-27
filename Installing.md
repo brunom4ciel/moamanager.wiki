@@ -3,8 +3,8 @@
 > [Distributions](#distributions)<br>
 > [Required packages](#required)<br>
 > [Installing MOAManager](#install)<br>
-> [Setting environment]() <br>
-> [Checking the installed]()<br>
+> [Setting environment](#environment) <br>
+> [Checking the installed](#checking)<br>
 
 The quickest way to install MOAManager is through a distribution or using the  available installer. If not available, then we recommend the required packages.
 
@@ -37,6 +37,8 @@ Decompress all files from linux-x86-install.tar.gz in /home/[user folder]/moaman
 > cd /home/[user folder]/moamanager/<br>
 > sudo sh install-setup.sh
 
+## Environment
+<a name="environment"></a>
 
 Required directory and permission 0777:<br>
 
@@ -68,6 +70,8 @@ and
 
 Decompress all files from Friedman-test in /opt/moamanager/friedman-test
 
+## Checking the installed
+<a name="checking"></a>
 
-
+Open http://localhost/moamanager/  in browser. If installed without problems, should appearance the welcome page.
 
