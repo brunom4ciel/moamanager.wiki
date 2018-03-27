@@ -39,3 +39,6 @@ In the latter, the tool also calculates the post-hoc tests using the methods of 
 
 **Formatting of results**:
 once the desired results are extracted, the user can choose to save them in the following formats: LaTeX, CSV, HTML or TXT. 
+
+## Bug reports
+If you find an issue in the server please report it so that it can be fixed in a future release. The defects can be send e-mail.
