@@ -34,8 +34,8 @@ It is possible for each user to have one or more versions associated with his/he
 **Statistical calculations**: another available feature is the statistical calculations 
 for accuracy, run-time and memory usage. 
 If the repetition facility has been used, the user can include their respective intervals, with $p$\% of confidence. 
-Also, if there is a need to perform comparisons between different results (e.g., the accuracy of several methods), the user may choose to use the Wilcoxon signed ranks or the Friedman test \cite{demsar:2006}. 
-In the latter, the tool also calculates the post-hoc tests using the methods of Bonferroni-Dunn, Nemenyi, Holm, Shaffer, and Bergmann-Hommel. \cite{garcia:2008}.
+Also, if there is a need to perform comparisons between different results (e.g., the accuracy of several methods), the user may choose to use the Wilcoxon signed ranks or the Friedman test. 
+In the latter, the tool also calculates the post-hoc tests using the methods of Bonferroni-Dunn, Nemenyi, Holm, Shaffer, and Bergmann-Hommel.
 
 **Formatting of results**:
-once the desired results are extracted, the user can choose to save them in the following formats: \LaTeX, CSV, HTML or TXT. 
+once the desired results are extracted, the user can choose to save them in the following formats: LaTeX, CSV, HTML or TXT. 
