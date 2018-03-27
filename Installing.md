@@ -1,16 +1,21 @@
 # Installing MOAManager
 
-> [Distributions](ss)<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;[Mac OS X]()<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;[Unix (and Unix-like)]()<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;[Windows]()<br>
-> [Required packages]()<br>
-> [Installing MOAManager]()<br>
+> [Distributions](#distributions)<br>
+> [Required packages](#required)<br>
+> [Installing MOAManager](#install)<br>
 > [Setting environment]() <br>
 > [Checking the installed]()<br>
 
+The quickest way to install MOAManager is through a distribution or using the  available installer. If not available, then we recommend the required packages.
 
+Note that MOAManager requires MOA 2014 customized with moa.tasks.EvaluationPrequential.java modified. The setup install on linux-x86-installation.tar.gz below will automatically install MOAManager for you. In case they do not, read the “Installing MOAManager” section below.
 
+## Distributions
+<a name="distributions"></a>
+The preferred option for installing MOAManager is with the automatic setup install on operating system Ubuntu.
+
+## Required packages
+<a name="required"></a>
 Links to software dependencies downloads:
 
 * [Apache 2 Web Server - Download Site](https://httpd.apache.org/download.cgi)
@@ -22,6 +27,39 @@ Links to software dependencies downloads:
 * [MOA: Massive Online Analysis - Download Site](https://moa.cms.waikato.ac.nz/downloads/)
 * [MOAManager - Download Site](https://github.com/brunom4ciel/moamanager/)
 * [Firefox Browser - Download Site](http://www.mozilla.org/en-US/firefox/new/)
+
+
+## Installing MOAManager
+<a name="install"></a>
+
+Required directory and permission 0777:<br>
+
+/var<br>
+---/www<br>
+------/html<br>
+---------/moamanager<br>
+------/moamanagerdata<br>
+---------exec<br>
+---------workspace<br>
+<br>
+/opt<br>
+---/moamanager<br>
+------/moa<br>
+---------/bin<br>
+---------/src<br>
+---------/lib<br>
+---------/datasets<br>
+------/friedman-test<br>
+---------bin<br>
+---------src<br>
+
+
+
+
+
+
+
+
 
 # Steps for installation and configuration.
 
@@ -190,62 +228,4 @@ sudo apt-get install libboost-all-dev
 g++ friedman_run.cpp -std=c++11 -o3 -o friedman_run
 
 
-
-# Installing MOAManager on Ubuntu
-
-In /var/www/html/ create a directory named moam -> /var/www/moam/
-
-sudo mkdir /var/www/moam
-
-modify permissions for 0777
-
-sudo chmod 0777 -R /var/www/moam/
-
-create directory for MOAManager files.
-
-sudo mkdir /var/www/moam/app/
-
-paste the MOA files into this directory.
-
-create directory to temp files.
-
-sudo mkdir /var/www/moam/output/
-
-create directory to users files
-
-sudo mkdir /var/www/moam/workspace/
-
-
-
-# Installing MOA on Ubuntu
-
-Create a directory in -> /opt/ named moa -> /opt/moa
-
-sudo mkdir /opt/moa/
-
-modify permissions for 0777
-
-sudo chmod 0777 -R /opt/moam/
-
-create bin directory
-
-sudo mkdir /opt/bin/
-
-paste the moa.jar files into this directory.
-
-create lib directory
-
-sudo mkdir /opt/moa/lib
-
-paste the .jar libs into this directory.
-
-create the datasets directory
-
-sudo mkdir /opt/datasets
-
-paste the .arff files into this directory.
-
-change permissions for 0777
-
-sudo chmod 0777 -R /opt/moam/
 
