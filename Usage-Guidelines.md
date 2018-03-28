@@ -90,7 +90,7 @@ Memory: The amount of memory used in bytes per second (Bytes / s). If the number
 ![Statistical Tests](https://image.ibb.co/cFaxaS/statistical_tests.png)
 The functionality related to the calculation of the statistical tests will be available in the link **Statistical**, located in the main menu. To perform the test, the results of the experiments should be inserted in the related **text area**. Each column should contain the different results of the same method, while the rows should be related to the different datasets.
 
-With the filled text area, the next step is to select which post-test will be used if statistical differences are found in the Friedman test. The options available are: Shaffer, Nemenyi, Holm, Bonferroni-Dunn, and Bergmann-Hommel. It is important to note that the Bergmann-Hommel post-test, because it has an exponential computational complexity, is not recommenced when the number of methods to be compared is greater than eight. Finally, all tests are performed with 95% confidence.
+After completing the **text area**, the next step is to select which post-test will be used if statistical differences are found in the Friedman test. The options available are: Shaffer, Nemenyi, Holm, Bonferroni-Dunn, and Bergmann-Hommel. It is important to note that the Bergmann-Hommel post-test, because it has an exponential computational complexity, is not recommenced when the number of methods to be compared is greater than eight. Finally, all tests are performed with 95% confidence.
 ***
 ## Trash<a name="trash"></a>
 ![Trash](https://image.ibb.co/f5EFvS/trash.png)
