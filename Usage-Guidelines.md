@@ -33,7 +33,7 @@ Taking into account the possibility of more than one user sharing resources from
 ## File Manager<a name="file"></a>
 ![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
 
-On the File Manager page, it is possible view scripts, compress ZIP file, documents, and more. The features available in this environment are:
+On the File Manager page, it is possible view scripts, compress ZIP files, documents, and more. The features available in this environment are:
 
 * Integrated Script Reader
 * Integrated Script Creator
@@ -52,9 +52,21 @@ On the File Manager page, it is possible view scripts, compress ZIP file, docume
 ***
 ## Script Creator<a name="creator"></a>
 ![Script Creator](https://image.ibb.co/b7tKN7/script_creator.png)
+
+Experiments can be configured to be run on MOA. For this, the user must select the evaluation methodology, the base classifier(s), the change detection method(s), and the dataset(s). In the latter, if the user chooses to use an artificial dataset, it is possible to specify the specific dataset generator(s), the size (in instances), the number of drifts, and the width of the drifts. If the user chooses a real-world dataset, the file location must be specified to be included in the command.
+
+In addition to the generation of MOA commands (previous paragraph), MOAManager offers the option to repeat them **n** times, varying the seeds of the datasets, automatically calculating the confidence intervals of accuracy, memory usage, and run-time of each script. It is important to note that this option is only available for artificial datasets.
+
 ***
 ## Task Initializer<a name="initializer"></a>
 ![Task Initializer](https://image.ibb.co/iLqAUn/task_initializer.png)
+
+Different MOA commands can be inserted sequentially into a **text area** to be run in the order they appear. The tool also allows that an execution script is loaded or saved for future use and the outputs of the experiments are stored in folders previously defined by the user (option **Save results in folder**).
+
+Besides, in order to optimize the run-time, MOAManager allows that the experiments are executed using **n** processes (cores), where **n** is a user-defined value (option **Number of Process Parallel**). It is also possible to set the maximum amount of memory used per process, allowing better control over machine resources (option **Memory Used by Process**).
+
+Finally, before starting an execution script, MOAManager allows the user to specify an email address and/or a mobile phone number. In this case, when the execution of the script is finished, the user is informed by email and/or SMS message (option **Notification**).
+
 ***
 ## Task Report<a name="report"></a>
 ![Task Report](https://image.ibb.co/kgneN7/task_report.png)
