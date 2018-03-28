@@ -10,7 +10,7 @@ This wiki collects a large amount of documentation relating to glossary together
 There are many third-party web sites and HOWTO's that give advice on MOA. 
 
 The following is an overview of the types of information available:
-
+ 
      Building and installing
      Configuration
      Base Components
