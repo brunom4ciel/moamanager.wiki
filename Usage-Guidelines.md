@@ -26,24 +26,25 @@
 ***
 ## System Monitor<a name="monitor"></a>
 ![System Monitor](https://image.ibb.co/gsgH9n/monitor.png)
+
 Taking into account the possibility of more than one user sharing resources from the same machine, it is possible to see its availability in a visual way. Thus, MOAManager provides information related to memory, CPU, and hard drive usage to help the user in choosing the most appropriate set up of resources for the experiments, e.g. the number of threads.
+
 ***
 ## File Manager<a name="file"></a>
 ![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
 
-File Manager is a file manager. Easily view scripts, compress ZIP file, documents and more.
+On the File Manager page, it is possible view scripts, compress ZIP file, documents, and more. The features available in this environment are:
 
-FEATURES
-- Integrated Script Reader
-- Integrated Script Creator
-- Supports documents
-- Integrated Script Running
-- Copy, move and zip multiple files
-- Transfer files from your PC/Mac using upload
-- Create and extract ZIP files
-- Delete and restore files
-- Support backup files
-- Statistical tests:  Friedman
+* Integrated Script Reader
+* Integrated Script Creator
+* Supports documents
+* Integrated Script Running
+* Copy, move and zip multiple files
+* Transfer files from your PC/Mac using upload
+* Create and extract ZIP files
+* Delete and restore files
+* Support backup files
+* Statistical tests:  Friedman
 
 ***
 ## Script Manager<a name="script_manager"></a>
@@ -63,6 +64,7 @@ FEATURES
 ***
 ## Data Extract<a name="extract"></a>
 ![Data Extract](https://image.ibb.co/i3n2aS/data_extraction.png)
+
 Once the experiments have been processed, it is possible to extract various information from the output files in **Data Extraction**. In this way, the available options are:
 
 * Accuracy: corresponds to the average hit of the method being evaluated. This average is estimated from the selected evaluation metric (TestThenTrain or Prequential). It is important to note that since the amount of repetitions has been defined to be greater than or equal to 1 (see **Script Creator**), the output of accuracy will be the final average of the repetitions (average of averages).
@@ -85,12 +87,15 @@ Memory: The amount of memory used in bytes per second (Bytes / s). If the number
 * Result Data: defines the format in which data output will be displayed in the browser (HTML, TXT, or LaTeX).
 
 * Export File: defines the format for outputs to be saved in a file. The last two options (Save in file and Overwrite existing file), if selected, save the file to the location where the MOAManager is running (e.g., on a remote server).
+
 ***
 ## Statistical Tests<a name="statistical"></a>
 ![Statistical Tests](https://image.ibb.co/cFaxaS/statistical_tests.png)
+
 The functionality related to the calculation of the statistical tests will be available in the link **Statistical**, located in the main menu. To perform the test, the results of the experiments should be inserted in the related **text area**. Each column should contain the different results of the same method, while the rows should be related to the different datasets.
 
 After completing the **text area**, the next step is to select which post-test will be used if statistical differences are found in the Friedman test. The options available are: Shaffer, Nemenyi, Holm, Bonferroni-Dunn, and Bergmann-Hommel. It is important to note that the Bergmann-Hommel post-test, because it has an exponential computational complexity, is not recommenced when the number of methods to be compared is greater than eight. Finally, all tests are performed with 95% confidence.
+
 ***
 ## Trash<a name="trash"></a>
 ![Trash](https://image.ibb.co/f5EFvS/trash.png)
