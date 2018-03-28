@@ -59,7 +59,7 @@ Decompress all files from MOAManager in /var/www/html/moamanager
 ---------/src<br>
 ---------/lib<br>
 ---------/datasets<br>
-------/friedman-test<br>
+------/friedman<br>
 ---------bin<br>
 ---------src<br>
 
@@ -67,7 +67,7 @@ Decompress all files from MOA in /opt/moamanager/moa
 
 and 
 
-Decompress all files from Friedman-test in /opt/moamanager/friedman-test
+Decompress all files from Friedman in /opt/moamanager/friedman
 
 ## Checking the installed
 <a name="checking"></a>
