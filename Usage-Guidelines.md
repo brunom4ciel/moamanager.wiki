@@ -23,6 +23,9 @@
 ***
 ## Log in<a name="login"></a>
 ![login](https://image.ibb.co/cOBdFS/login.png)
+
+Each user has his/her own account with customized directories for scripts, files, backups, and trash bin, independent from those of other users. For this, it is necessary to register in the MOAManager, informing a user and a password. In case of loss/forgetting of the password, it is possible to recover it informing the registered e-mail.
+
 ***
 ## System Monitor<a name="monitor"></a>
 ![System Monitor](https://image.ibb.co/gsgH9n/monitor.png)
