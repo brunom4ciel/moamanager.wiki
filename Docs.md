@@ -53,7 +53,9 @@ Documentation is an important part of software engineering. Types of documentati
 |                  | F19     | View processes - top 10            | Allows you to view ten processes - the ones that are most consuming hardware resources  |
 
 
+## Architecture/Design
 
+![Architecture/Design](https://image.ibb.co/gvpRZx/pkg_moa.png)
 
 
 
