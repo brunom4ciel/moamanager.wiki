@@ -29,7 +29,7 @@
 </li>
 <li>includes
 <ul>
-<li>bootstrapping.php</li>
+<li><b>bootstrapping.php</b> <i>-- responsible for loading application dependencies and framework.</i></li>
 <li>defines.php</li>
 </ul>
 </li>
@@ -42,7 +42,7 @@
 </ul>
 <li>resource</li>
 <li>templates</li>
-<li>index.php</li>
+<li><b>index.php</b> <i>-- responsible for launching the application.</i></li>
 </ul>
 </li>
 </ul>
