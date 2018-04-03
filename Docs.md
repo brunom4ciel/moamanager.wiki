@@ -1,4 +1,4 @@
-Beginners are strongly recommended to read these two pages first:
+Beginners are strongly recommended to read these two pages first: 
 
 The concepts page, which provides a very light overview of how the MOAManager works.
 The getting started page, which gives an introduction to installing and configuring the MOAManager.
