@@ -42,7 +42,7 @@
 </ul>
 <li>resource</li>
 <li>templates</li>
-<li><b>index.php</b> <i>-- responsible for launching the application.</i></li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moa.index.php">index.php</a> <i>-- responsible for launching the application.</i></li>
 </ul>
 </li>
 </ul>
