@@ -1,20 +1,20 @@
+# Structure of packages and files.
 
-
 <ul>
-<li>moam
+<li><b>moam</b>
 <ul>
-<li>components
+<li><b>components</b>
 <ul>
-<li>components</li>
-<li>core</li>
-<li>includes</li>
-<li>language</li>
-<li>libraries</li>
-<li>resource</li>
-<li>templates</li>
+<li><b>components</b></li>
+<li><b>core</b></li>
+<li><b>includes</b></li>
+<li><b>language</b></li>
+<li><b>libraries</b></li>
+<li><b>resource</b></li>
+<li><b>templates</b></li>
 </ul>
 </li>
-<li>core
+<li><b>core</b>
 <ul>
 <li>template.php</li>
 <li>properties-sample.php</li>
@@ -27,21 +27,21 @@
 <li>abstractapplication.php</li>
 </ul>
 </li>
-<li>includes
+<li><b>includes</b>
 <ul>
 <li><b>bootstrapping.php</b> <i>-- responsible for loading application dependencies and framework.</i></li>
 <li>defines.php</li>
 </ul>
 </li>
 
-<li>language</li>
-<li>libraries</li>
+<li><b>language</b></li>
+<li><b>libraries</b></li>
 <ul>
-<li>core</li>
-<li>phpmailer</li>
+<li><b>core</b></li>
+<li><b>phpmailer</b></li>
 </ul>
-<li>resource</li>
-<li>templates</li>
+<li><b>resource</b></li>
+<li><b>templates</b></li>
 <li><a href="https://github.com/brunom4ciel/moamanager/wiki/moa.index.php">index.php</a> <i>-- responsible for launching the application.</i></li>
 </ul>
 </li>
