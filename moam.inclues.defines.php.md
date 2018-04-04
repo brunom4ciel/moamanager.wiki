@@ -13,22 +13,22 @@
 
 **DIRNAME_SCRIPT** // defines the path of the scripts directory in workspace from user.
 
-DIRNAME_TRASH
+**DIRNAME_TRASH** // defines the path of the trash directory in workspace from user.
 
-DIRNAME_BACKUP
+**DIRNAME_BACKUP** // defines the path of the backup directory in workspace from user.
 
-APPLICATION_NAME
+**APPLICATION_NAME** // defines the path of the scripts directory in workspace from user.
 
-SESSION_NAME
+**SESSION_NAME**
 
-PATH_WWW
+**PATH_WWW** // 
 
-WWW_RESOURCE
+**WWW_RESOURCE** // defines the path of the resource directory.
 
-WWW_IMAGES
+**WWW_IMAGES** // defines the path of the images directory in resource.
 
-LANGUAGE_DEFAULT
+**LANGUAGE_DEFAULT** // defines the default language.
 
-IS_WIN
+**IS_WIN** // defines the path of the scripts directory in workspace from user.
 
-IS_UNIX
+**IS_UNIX** // defines the path of the scripts directory in workspace from user.
