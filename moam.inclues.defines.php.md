@@ -1,25 +1,25 @@
 
 **PATH_ROOT** // base path
 
-**PATH_CORE** // defines the path of the core directory.
+**PATH_CORE** // define the path of the core directory.
 
-**PATH_LIBRARIES** // defines the path of the libraries directory.
+**PATH_LIBRARIES** // define the path of the libraries directory.
 
-**PATH_COMPONENTS** //defines the path of the components directory.
+**PATH_COMPONENTS** //define the path of the components directory.
 
-**PATH_TEMPLATES** // defines the path of the templates directory.
+**PATH_TEMPLATES** // define the path of the templates directory.
 
-**PATH_LANGUAGE** // defines the path of the language directory.
+**PATH_LANGUAGE** // define the path of the language directory.
 
-**DIRNAME_SCRIPT** // defines the name of the scripts directory in workspace from user.
+**DIRNAME_SCRIPT** // define the name of the scripts directory in workspace from user.
 
-**DIRNAME_TRASH** // defines the name of the trash directory in workspace from user.
+**DIRNAME_TRASH** // define the name of the trash directory in workspace from user.
 
-**DIRNAME_BACKUP** // defines the name of the backup directory in workspace from user.
+**DIRNAME_BACKUP** // define the name of the backup directory in workspace from user.
 
-**APPLICATION_NAME** // defines the application name.
+**APPLICATION_NAME** // define the application name.
 
-**SESSION_NAME** // defines session name
+**SESSION_NAME** // define session name
 
 **PATH_WWW** // define the defaul path of directory
 
