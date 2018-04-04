@@ -11,17 +11,17 @@
 
 **PATH_LANGUAGE** // defines the path of the language directory.
 
-**DIRNAME_SCRIPT** // defines the path of the scripts directory in workspace from user.
+**DIRNAME_SCRIPT** // defines the name of the scripts directory in workspace from user.
 
-**DIRNAME_TRASH** // defines the path of the trash directory in workspace from user.
+**DIRNAME_TRASH** // defines the name of the trash directory in workspace from user.
 
-**DIRNAME_BACKUP** // defines the path of the backup directory in workspace from user.
+**DIRNAME_BACKUP** // defines the name of the backup directory in workspace from user.
 
-**APPLICATION_NAME** // defines the path of the scripts directory in workspace from user.
+**APPLICATION_NAME** // defines the application name.
 
-**SESSION_NAME**
+**SESSION_NAME** // defines session name
 
-**PATH_WWW** // 
+**PATH_WWW** // define the defaul path of directory
 
 **WWW_RESOURCE** // defines the path of the resource directory.
 
@@ -29,6 +29,6 @@
 
 **LANGUAGE_DEFAULT** // defines the default language.
 
-**IS_WIN** // defines the path of the scripts directory in workspace from user.
+**IS_WIN** // defines if ms windows
 
-**IS_UNIX** // defines the path of the scripts directory in workspace from user.
+**IS_UNIX** // defines the version unix
