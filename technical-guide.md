@@ -15,7 +15,7 @@
 </ul>
 </li>
 <li><b>core</b>
-<ul>
+<ul> 
 <li>template.php</li>
 <li>properties-sample.php</li>
 <li>properties.php</li>
