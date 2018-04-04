@@ -1,1 +1,17 @@
-Concentra.
+## Responsible for defining the constants:
+
+**_EXEC** `// Constant that is checked in included files to prevent direct access.`
+
+**PATH_BASE** `// Constant that define path relative to the server's filesystem.`
+
+Import the files:
+
+moam.inclues.defines.php'; `// Responsible for defining others constants`
+
+moam.inclues.bootstrapping.php'; `// Responsible for import others files`
+
+
+$application = Framework::getApplication(); `// Instantiate the application.`
+
+$application->execute(); `// Execute the application.`
+
