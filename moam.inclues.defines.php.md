@@ -21,14 +21,14 @@
 
 **SESSION_NAME** // define session name
 
-**PATH_WWW** // define the defaul path of directory
+**PATH_WWW** // define the default directory from application on Web server.
 
-**WWW_RESOURCE** // defines the path of the resource directory.
+**WWW_RESOURCE** // define the path of the resource directory from application on Web server.
 
-**WWW_IMAGES** // defines the path of the images directory in resource.
+**WWW_IMAGES** // define the path of the images directory from application on Web server.
 
 **LANGUAGE_DEFAULT** // defines the default language.
 
-**IS_WIN** // defines if ms windows
+**IS_WIN** // define if microsoft windows
 
-**IS_UNIX** // defines the version unix
+**IS_UNIX** // define the version unix
