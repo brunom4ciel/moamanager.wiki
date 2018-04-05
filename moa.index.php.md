@@ -6,7 +6,7 @@
 
 Import the files:
 
-[moam\inclues\defines.php](https://github.com/brunom4ciel/moamanager/wiki/moam.inclues.defines.php); `// Responsible for defining others constants`
+[moam\inclues\defines.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Cinclues%5Cdefines.php); `// Responsible for defining others constants`
 
 [moam\inclues\bootstrapping.php](https://github.com/brunom4ciel/moamanager/wiki/moam.inclues.bootstrapping.php); `// Responsible for import others files`
 
