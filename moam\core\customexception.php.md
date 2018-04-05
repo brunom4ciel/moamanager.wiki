@@ -1,0 +1,1 @@
+Extends Exception that implement moam\core\iexception.php
