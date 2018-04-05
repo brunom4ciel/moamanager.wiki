@@ -1,7 +1,7 @@
 
 import the files:
 
-moam\core\iexception.php // Interface that define the class Exception.
+[moam\core\iexception.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Ciexception.php) // Interface that define the class Exception.
 
 moam\core\customexception.php
 
