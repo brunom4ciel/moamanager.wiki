@@ -27,7 +27,9 @@
 
 **WWW_IMAGES** // define the path of the images directory from application on Web server.
 
-**LANGUAGE_DEFAULT** // defines the default language.
+**TEMPLATE_DEFAULT** //define the default template.
+
+**LANGUAGE_DEFAULT** // define the default language.
 
 **IS_WIN** // define if microsoft windows
 
