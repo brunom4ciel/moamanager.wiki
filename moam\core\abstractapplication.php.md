@@ -1,62 +1,91 @@
+/**
+ * Abstract class Application
+ * 
+ * @package    moam\core
+ *
+ */
 
 
-abstract class AbstractApplication
-{
+	/**
+	 * HTTP Request variables. This is a 'superglobal', or automatic 
+	 * global, variable. This simply means that it is available in all 
+	 * scopes throughout a script. An associative array that by default 
+	 * contains the contents of $_GET, $_POST.
+	 *
+	 * @param string $keyname	key name array
+	 *
+	 * @return midex
+	 */
+	public static function getParameter($keyname)
+	{
+		switch ($_SERVER['REQUEST_METHOD']) {
+			case 'POST':
 
-    
+				if (strpos($_SERVER['CONTENT_TYPE'], "multipart/form-data") === false) {
+					// possui upload
+				} else {
+					// nao possui docs
 
-    public static function getParameter($keyname)
-    {
-        switch ($_SERVER['REQUEST_METHOD']) {
-            case 'POST':
+					if (isset($_POST[$keyname]))
+						$_REQUEST[$keyname] = $_POST[$keyname];
+				}
 
-                if (strpos($_SERVER['CONTENT_TYPE'], "multipart/form-data") === false) {
-                    // possui upload
-                } else {
-                    // nao possui docs
+				break;
+			case 'GET':
 
-                    if (isset($_POST[$keyname]))
-                        $_REQUEST[$keyname] = $_POST[$keyname];
-                }
+				break;
+			case 'PUT':
 
-                break;
-            case 'GET':
+				$post_vars = null;
 
-                break;
-            case 'PUT':
+				parse_str(file_get_contents("php://input"), $post_vars);
+				$_REQUEST = $post_vars;
 
-                $post_vars = null;
+				break;
+			case 'DELETE':
 
-                parse_str(file_get_contents("php://input"), $post_vars);
-                $_REQUEST = $post_vars;
+				parse_str(file_get_contents("php://input"), $post_vars);
+				$_REQUEST = $post_vars;
 
-                break;
-            case 'DELETE':
+				break;
+		}
 
-                parse_str(file_get_contents("php://input"), $post_vars);
-                $_REQUEST = $post_vars;
+		if (isset($_REQUEST[$keyname]))
+			return $_REQUEST[$keyname];
+		else
+			return null;
+	}
 
-                break;
-        }
+	/**
+	 * Set HTTP variable. 
+	 * 
+	 * @param string 	$keyname	key name array
+	 * @param mixed		$value		value
+	 * 
+	 * @return void
+	 */
+	public static function setParameter($keyname, $value)
+	{
+		$_REQUEST[$keyname] = $value;
+	}
 
-        if (isset($_REQUEST[$keyname]))
-            return $_REQUEST[$keyname];
-        else
-            return null;
-    }
-
-    public static function setParameter($keyname, $value)
-    {
-        $_REQUEST[$keyname] = $value;
-    }
-
+	/**
+	 * Get the value of the component name HTTP variable.
+	 *  
+	 * @return string
+	 */
     public static function getComponent()
     {
         return self::getParameter('component');
     }
 
+	/**
+	 * Get the value of the controller name HTTP variable.
+	 *  
+	 * @return string
+	 */
     public function getController()
     {
         return self::getParameter('controller');
     }
-}
+
