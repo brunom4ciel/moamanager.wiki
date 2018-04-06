@@ -5,7 +5,7 @@ import the files:
 
 [moam\core\customexception.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Ccustomexception.php)
 
-moam\core\appexception.php
+[moam\core\appexception.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Cappexception.php)
 
 moam\core\abstractapplication.php
 
