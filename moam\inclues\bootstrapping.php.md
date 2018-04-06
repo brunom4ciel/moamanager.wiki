@@ -9,11 +9,11 @@ import the files:
 
 [moam\core\abstractapplication.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Cabstractapplication.php)
 
-moam\core\application.php
+[moam\core\application.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Capplication.php)
 
-moam\core\framework.php
+[moam\core\framework.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Cframework.php)
 
-moam\core\template.php
+[moam\core\template.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Ctemplate.php)
 
-moam\core\properties.php
+[moam\core\properties.php](https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Cproperties.php)
 
