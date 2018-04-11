@@ -29,8 +29,8 @@
 </li>
 <li><b>includes</b>
 <ul>
-<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Cinclues%5Cbootstrapping.php">bootstrapping.php</a> <i>-- responsible for loading application dependencies and framework.</i></li>
-<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Cinclues%5Cdefines.php">defines.php</a></li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Cinclues%5Cdefines.php">defines.php</a> // Responsible for defining others constants</li> 
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Cinclues%5Cbootstrapping.php">bootstrapping.php</a> <i>// Responsible for loading application dependencies and framework.</i></li>
 </ul>
 </li>
 
