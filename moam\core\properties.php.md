@@ -60,7 +60,7 @@ abstract class Properties
 	 * @return void
 	 */
 
-    public static function setUser_type_default($type)
+   public static function setUser_type_default($type)
 
 	/**
 	 * Get the value of the type of user.
