@@ -1,10 +1,11 @@
+<pre>
 /**
  * Abstract class Application
  * 
  * @package    moam\core
  *
  */
-
+abstract class AbstractApplication
 
 	/**
 	 * HTTP Request variables. This is a 'superglobal', or automatic 
@@ -16,7 +17,7 @@
 	 *
 	 * @return mixed
 	 */
-	public static function getParameter($keyname)
+    public static function getParameter($keyname)
 	
 	/**
 	 * Set HTTP variable. 
@@ -26,7 +27,7 @@
 	 * 
 	 * @return void
 	 */
-	public static function setParameter($keyname, $value)
+    public static function setParameter($keyname, $value)
 	
 
 	/**
