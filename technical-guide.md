@@ -32,7 +32,7 @@
 </ul>
 <li><b>resource</b> // the features package has the extensions of static files like figures and documents in general.</li>
 <li><b>templates</b> // the templates package has the plug-in extensions to customize the application.</li>
-<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moa.index.php">index.php</a> <i>-- responsible for launching the application.</i></li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moa.index.php">index.php</a> <i>// responsible for launching the application.</i></li>
 </ul>
 </li>
 </ul>
