@@ -14,7 +14,7 @@
 	 *
 	 * @param string $keyname	key name array
 	 *
-	 * @return midex
+	 * @return mixed
 	 */
 	public static function getParameter($keyname)
 	
