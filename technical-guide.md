@@ -3,18 +3,8 @@
 <ul>
 <li><b>moam</b>
 <ul>
-<li><b>components</b>
-<ul>
-<li><b>components</b></li>
-<li><b>core</b></li>
-<li><b>includes</b></li>
-<li><b>language</b></li>
-<li><b>libraries</b></li>
-<li><b>resource</b></li>
-<li><b>templates</b></li>
-</ul>
-</li>
-<li><b>core</b>
+<li><b>components</b> //package of components that extend the functionality of the application.</li>
+<li><b>core</b> // the core package has the requirements to start an application.
 <ul> 
 <li>template.php</li>
 <li>properties-sample.php</li>
@@ -27,15 +17,15 @@
 <li>abstractapplication.php</li>
 </ul>
 </li>
-<li><b>includes</b>
+<li><b>includes</b> //the includes package has the necessary libraries and parameterizations to instantiate an application.
 <ul>
 <li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Cinclues%5Cdefines.php">defines.php</a> // Responsible for defining others constants</li> 
 <li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Cinclues%5Cbootstrapping.php">bootstrapping.php</a> <i>// Responsible for loading application dependencies and framework.</i></li>
 </ul>
 </li>
 
-<li><b>language</b></li>
-<li><b>libraries</b></li>
+<li><b>language</b> //the language package has the language extensions for the application components.</li>
+<li><b>libraries</b> //the libraries package has extensions through libraries and can be shared among all components.</li>
 <ul>
 <li><b>core</b></li>
 <li><b>phpmailer</b></li>
