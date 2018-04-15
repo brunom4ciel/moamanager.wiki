@@ -1,6 +1,6 @@
 <pre>
 /**
- * Abstract class Application
+ * Abstract class AbstractApplication
  * 
  * @package    moam\core
  *
