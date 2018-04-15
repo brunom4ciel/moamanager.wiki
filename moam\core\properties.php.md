@@ -59,6 +59,7 @@ abstract class Properties
 	 * 
 	 * @return void
 	 */
+
     public static function setUser_type_default($type)
 
 	/**
@@ -66,6 +67,7 @@ abstract class Properties
 	 *  
 	 * @return integer
 	 */
+
     public static function getser_type_default()
 
 	
@@ -76,6 +78,7 @@ abstract class Properties
 	 * 
 	 * @return void
 	 */
+
     public static function setAcl_autoremove_account($acl_autoremove_account)
 
 
@@ -84,6 +87,7 @@ abstract class Properties
 	 * 
 	 * @return	boolean
 	 */
+
     public static function getAcl_autoremove_account()
 
 
@@ -94,6 +98,7 @@ abstract class Properties
 	 * 
 	 * @return void
 	 */
+
     public static function setBase_directory_destine($base_directory_destine)
 
 
@@ -106,6 +111,7 @@ abstract class Properties
 	 * 
 	 * @return	mixed	directory list
 	 */
+
     public static function getBase_directory_destine($application = null)
    
     
@@ -116,6 +122,7 @@ abstract class Properties
 	 * 
 	 * @return	void
 	 */
+
     public static function setBase_directory_destine_exec($base_directory_destine_exec)
 
 
@@ -126,6 +133,7 @@ abstract class Properties
 	 * 
 	 * @return	void
 	 */
+
     public static function getBase_directory_destine_exec()
 
 
@@ -136,6 +144,7 @@ abstract class Properties
 	 * 
 	 * @return	void
 	 */
+
     public static function setBase_directory_moa($base_directory_moa)
 
     
@@ -144,6 +153,7 @@ abstract class Properties
 	 * 
 	 * @return	string
 	 */
+
     public static function getBase_directory_moa()
 
 
@@ -155,6 +165,7 @@ abstract class Properties
 	 * 
 	 * @return	void
 	 */
+
     public static function setBase_directory_moa_jar_default($base_directory_moa_jar_default)
 
 
@@ -166,6 +177,7 @@ abstract class Properties
 	 * 
 	 * @return	void
 	 */
+
     public static function getBase_directory_moa_jar_default()
 
 
@@ -176,6 +188,7 @@ abstract class Properties
 	 * 
 	 * @return	void
 	 */
+
     public static function setApp_title($app_title)
 
 	/**
@@ -185,4 +198,5 @@ abstract class Properties
 	 * 
 	 * @return	void
 	 */
+
     public static function getApp_title()
