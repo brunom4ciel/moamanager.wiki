@@ -6,15 +6,15 @@
 <li><b>components</b> // package of components that extend the functionality of the application.</li>
 <li><b>core</b> // the core package has the requirements to start an application.
 <ul> 
-<li>template.php // Template class</li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Ctemplate.php">template.php</a> // Template class</li>
 <li>properties-sample.php // Properties class copy</li>
-<li>properties.php // Properties class</li>
-<li>iexception.php // Interface that define the class Exception.</li>
-<li>framework.php // Framework class</li>
-<li>customexception.php // Extend the Exception class.</li>
-<li>application.php // Application Class</li>
-<li>appexception.php // Extend the CustomException class</li>
-<li>abstractapplication.php // Abstract Application class</li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Cproperties.php">properties.php</a> // Properties class</li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Ciexception.php">iexception.php</a> // Interface that define the class Exception.</li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Cframework.php">framework.php</a> // Framework class</li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Ccustomexception.php">customexception.php</a> // Extend the Exception class.</li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Capplication.php">application.php</a> // Application Class</li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Cappexception.php">appexception.php</a> // Extend the CustomException class</li>
+<li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Cabstractapplication.php">abstractapplication.php</a> // Abstract Application class</li>
 </ul>
 </li>
 <li><b>includes</b> // the includes package has the necessary libraries and parameterizations to instantiate an application.
