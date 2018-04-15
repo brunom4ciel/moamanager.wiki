@@ -54,10 +54,10 @@
 <li><b>file</b> // file manager</li>
 <li><b>json</b> // json manager </li>
 <li><b>log</b> // execution historic</li>
-<li><b>menu</b></li>
+<li><b>menu</b> // custom menu application</li>
 <li><b>mining</b> // extract metrics</li>
 <li><b>sms</b> //send sms</li>
-<li><b>sys</b></li>
+<li><b>sys</b> // system functions</li>
 <li><b>user</b> // user manager</li>
 <li><b>utils</b> // utils functions</li>
 </ul>
