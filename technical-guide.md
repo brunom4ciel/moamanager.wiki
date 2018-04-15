@@ -30,8 +30,8 @@
 <li><b>core</b> // the core sub-package has the native extensions of the application.</li>
 <li><b>phpmailer</b> //the phpmailer sub package has the necessary libraries to instantiate phpmailer. All third-party extensions can be connect to the application by creating a package with the unique name inside the libraries package.</li>
 </ul>
-<li><b>resource</b></li>
-<li><b>templates</b></li>
+<li><b>resource</b> // the features package has the extensions of static files like figures and documents in general.</li>
+<li><b>templates</b> // the templates package has the plug-in extensions to customize the application.</li>
 <li><a href="https://github.com/brunom4ciel/moamanager/wiki/moa.index.php">index.php</a> <i>-- responsible for launching the application.</i></li>
 </ul>
 </li>
