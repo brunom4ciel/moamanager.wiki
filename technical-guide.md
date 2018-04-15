@@ -3,7 +3,43 @@
 <ul>
 <li><b>moam</b>
 <ul>
-<li><b>components</b> // package of components that extend the functionality of the application.</li>
+<li><b>components</b> // package of components that extend the functionality of the application.
+<ul>
+<li><b>about</b></li>
+<li><b>alert</b></li>
+<li><b>analyze</b></li>
+<li><b>backup</b></li>
+<li><b>creator</b></li>
+<li><b>data</b></li>
+<li><b>evaluation</b></li>
+<li><b>experiment</b></li>
+<li><b>extract</b></li>
+<li><b>files</b></li>
+<li><b>generator</b></li>
+<li><b>home</b></li>
+<li><b>index</b></li>
+<li><b>learner</b></li>
+<li><b>learner_base</b></li>
+<li><b>method</b></li>
+<li><b>methodology</b></li>
+<li><b>methodology_type</b></li>
+<li><b>moa</b></li>
+<li><b>resource</b></li>
+<li><b>scripts</b></li>
+<li><b>settings</b></li>
+<li><b>statistical</b></li>
+<li><b>stream</b></li>
+<li><b>stream_type</b></li>
+<li><b>task_list</b></li>
+<li><b>template_method</b></li>
+<li><b>template_method_list</b></li>
+<li><b>template_stream</b></li>
+<li><b>template_stream_list</b></li>
+<li><b>trash</b></li>
+<li><b>user</b></li>
+</ul>
+
+</li>
 <li><b>core</b> // the core package has the requirements to start an application.
 <ul> 
 <li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Ccore%5Ctemplate.php">template.php</a> // Template class</li>
