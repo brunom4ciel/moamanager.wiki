@@ -10,7 +10,7 @@
  */
 
 class Application extends AbstractApplication
-{
+
 
     private $outputview = "";
 
