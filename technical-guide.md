@@ -46,7 +46,23 @@
 <li><b>language</b> // the language package has the language extensions for the application components.</li>
 <li><b>libraries</b> // the libraries package has extensions through libraries and can be shared among all components.</li>
 <ul>
-<li><b>core</b> // the core sub-package has the native extensions of the application.</li>
+<li><b>core</b> // the core sub-package has the native extensions of the application.
+<ul>
+<li><b>date</b> // date and time.</li>
+<li><b>db</b> // database access</li>
+<li><b>email</b> // send mail </li>
+<li><b>file</b> // file manager</li>
+<li><b>json</b> // json manager </li>
+<li><b>log</b> // execution historic</li>
+<li><b>menu</b></li>
+<li><b>mining</b> // extract metrics</li>
+<li><b>sms</b> //send sms</li>
+<li><b>sys</b></li>
+<li><b>user</b> // user manager</li>
+<li><b>utils</b> // utils functions</li>
+</ul>
+
+</li>
 <li><b>phpmailer</b> //the phpmailer sub package has the necessary libraries to instantiate phpmailer. All third-party extensions can be connect to the application by creating a package with the unique name inside the libraries package.</li>
 </ul>
 <li><b>resource</b> // the features package has the extensions of static files like figures and documents in general.</li>
