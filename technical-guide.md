@@ -6,15 +6,15 @@
 <li><b>components</b> // package of components that extend the functionality of the application.</li>
 <li><b>core</b> // the core package has the requirements to start an application.
 <ul> 
-<li>template.php</li>
-<li>properties-sample.php</li>
-<li>properties.php</li>
-<li>iexception.php</li>
-<li>framework.php</li>
-<li>customexception.php</li>
-<li>application.php</li>
-<li>appexception.php</li>
-<li>abstractapplication.php</li>
+<li>template.php // Template class</li>
+<li>properties-sample.php // Properties class copy</li>
+<li>properties.php // Properties class</li>
+<li>iexception.php // Interface that define the class Exception.</li>
+<li>framework.php // Framework class</li>
+<li>customexception.php // Extend the Exception class.</li>
+<li>application.php // Application Class</li>
+<li>appexception.php // Extend the CustomException class</li>
+<li>abstractapplication.php // Abstract Application class</li>
 </ul>
 </li>
 <li><b>includes</b> // the includes package has the necessary libraries and parameterizations to instantiate an application.
