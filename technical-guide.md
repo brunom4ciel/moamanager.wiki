@@ -5,22 +5,21 @@
 <ul>
 <li><b>components</b> // package of components that extend the functionality of the application.
 <ul>
-<li><b>about</b></li>
-<li><b>alert</b></li>
-<li><b>backup</b></li>
+<li><b>about</b> // tool presentation.</li>
+<li><b>alert</b> // message box</li>
+<li><b>backup</b> // backup manager</li>
 <li><b>creator</b></li>
-<li><b>data</b></li>
 <li><b>extract</b></li>
-<li><b>files</b></li>
+<li><b>files</b> // file manager</li>
 <li><b>generator</b></li>
 <li><b>home</b></li>
 <li><b>index</b></li>
 <li><b>moa</b></li>
 <li><b>resource</b></li>
-<li><b>scripts</b></li>
+<li><b>scripts</b> // script manager</li>
 <li><b>settings</b></li>
 <li><b>statistical</b></li>
-<li><b>trash</b></li>
+<li><b>trash</b> // trash manager</li>
 <li><b>user</b></li>
 </ul>
 
