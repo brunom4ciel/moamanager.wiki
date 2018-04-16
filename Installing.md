@@ -13,7 +13,7 @@ Note that MOAManager requires MOA 2014 customized with moa.tasks.EvaluationPrequ
 <a name="distributions"></a>
 The preferred option for installing MOAManager is with the automatic setup install on operating system Ubuntu.
 
-## Required packages
+## Required components
 <a name="required"></a>
 Links to software dependencies downloads:
 
