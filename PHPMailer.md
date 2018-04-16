@@ -1,6 +1,6 @@
 Use of the PHPMailer in the MOAManager:
 
-file in package moam\core\email\UsageReportMail.php
+file UsageReportMail.php in package moam\core\email
 
 <pre>
 class UsageReportMail
