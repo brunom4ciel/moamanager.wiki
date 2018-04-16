@@ -1,6 +1,6 @@
 Use of the MySQL in the MOAManager:
 
-file in package moam\core\properties.php
+file properties.php in package moam\core
 
 <pre>
 abstract class Properties
