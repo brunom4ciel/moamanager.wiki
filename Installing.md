@@ -1,9 +1,10 @@
 > # Table of Contents
 > [Distributions](#distributions)<br>
-> [Required packages](#required)<br>
+> [Required components](#required)<br>
 > [Installing MOAManager](#install)<br>
 > [Setting environment](#environment) <br>
 > [Checking the installed](#checking)<br>
+> [Configuration](#configuration)<br>
 
 The quickest way to install MOAManager is through a distribution or using the  available installer. If not available, then we recommend the required packages.
 
@@ -75,3 +76,6 @@ Decompress all files from Friedman in /opt/moamanager/friedman
 Open http://localhost/moamanager/  in browser. If installed without problems, should appearance the welcome page.
 
 ![image](https://image.ibb.co/cjNDKn/Screen_Shot_2018_03_27_at_12_26_46.png)
+
+## Configuration
+<a name="configuration"></a>
