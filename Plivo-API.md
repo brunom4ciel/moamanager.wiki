@@ -6,7 +6,7 @@ Plivo Register <a href="https://console.plivo.com/accounts/register/">https://co
 
 Use of the Plivo API in the MOAManager:
 
-file in package moam\core\properties.php
+file properties.php in package moam\core
 
 <pre>
 abstract class Properties
