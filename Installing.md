@@ -82,6 +82,6 @@ Open http://localhost/moamanager/  in browser. If installed without problems, sh
 
 Configuration parameters:
 
-* [Plivo API](https://github.com/brunom4ciel/moamanager/wiki/plivoapi)
-* [MySQL](https://github.com/brunom4ciel/moamanager/wiki/mysql)  
-* [PHPMailer](https://github.com/brunom4ciel/moamanager/wiki/phpmailer)  
+* [Plivo API](https://github.com/brunom4ciel/moamanager/wiki/Plivo-API)
+* [MySQL](https://github.com/brunom4ciel/moamanager/wiki/MySQL)  
+* [PHPMailer](https://github.com/brunom4ciel/moamanager/wiki/PHPMailer)  
