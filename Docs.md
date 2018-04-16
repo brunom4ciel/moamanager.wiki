@@ -57,8 +57,9 @@ Types of documentation include:
 
 
 ## Technical 
-
-
+<a href="https://github.com/brunom4ciel/moamanager/wiki/technical-guide">Click here</a>
+## End user 
+<a href="https://github.com/brunom4ciel/moamanager/wiki/Usage-Guidelines">Click here</a>
 
 
 
