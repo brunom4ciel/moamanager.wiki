@@ -11,15 +11,15 @@ There are many third-party web sites and HOWTO's that give advice on MOA.
 
 The following is an overview of the types of information available:
 
-     <a href="https://github.com/brunom4ciel/moamanager/wiki/Installing">Building and installing</a>
-     <a href="https://github.com/brunom4ciel/moamanager/wiki/Installing">Configuration</a>
-     <a href="https://github.com/brunom4ciel/moamanager/wiki/Installing">Base Components</a>
-     <a href="https://github.com/brunom4ciel/moamanager/wiki/FAQ">FAQ</a>
+<a href="https://github.com/brunom4ciel/moamanager/wiki/Installing">Building and installing</a><br>
+<a href="https://github.com/brunom4ciel/moamanager/wiki/Installing">Configuration</a><br>
+<a href="https://github.com/brunom4ciel/moamanager/wiki/Installing">Base Components</a><br>
+<a href="https://github.com/brunom4ciel/moamanager/wiki/FAQ">FAQ</a><br>
 
 
 Software documentation is written text or illustration that accompanies computer software or is embedded in the source code. It either explains how it operates or how to use it, and may mean different things to people in different roles.
 
-Documentation is an important part of software engineering. Types of documentation include:
+Types of documentation include:
 
 * Requirements – Statements that identify attributes, capabilities, characteristics, or qualities of a system. This is the foundation for what will be or has been implemented.
 * Architecture/Design – Overview of software. Includes relations to an environment and construction principles to be used in design of software components.
