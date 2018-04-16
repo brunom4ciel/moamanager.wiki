@@ -50,9 +50,7 @@ On the File Manager page, it is possible view scripts, compress ZIP files, docum
 * Statistical tests:  Friedman
 
 ***
-## Script Manager<a name="script_manager"></a>
-![Script Manager](https://image.ibb.co/mxFc9n/script_manager.png)
-***
+
 ## Script Creator<a name="creator"></a>
 ![Script Creator](https://image.ibb.co/b7tKN7/script_creator.png)
 
@@ -61,6 +59,14 @@ Experiments can be configured to be run on MOA. For this, the user must select t
 In addition to the generation of MOA commands (previous paragraph), MOAManager offers the option to repeat them **n** times, varying the seeds of the datasets, automatically calculating the confidence intervals of accuracy, memory usage, and run-time of each script. It is important to note that this option is only available for artificial datasets.
 
 ***
+
+## Script Manager<a name="script_manager"></a>
+![Script Manager](https://image.ibb.co/mxFc9n/script_manager.png)
+
+MOAManager allows you to manage scripts created through an interface. Thus, various actions can be performed, including creating/deleting files and directories, compress/decompress files, and executing one or more scripts.
+
+***
+
 ## Task Initializer<a name="initializer"></a>
 ![Task Initializer](https://image.ibb.co/iLqAUn/task_initializer.png)
 
@@ -73,9 +79,15 @@ Finally, before starting an execution script, MOAManager allows the user to spec
 ***
 ## Task Report<a name="report"></a>
 ![Task Report](https://image.ibb.co/kgneN7/task_report.png)
+
+It provides information related to running scripts (e.g. start time and end time), and stores possible failures that may occur (saved in log files).
+
 ***
 ## Task Manager<a name="task_manager"></a>
 ![Task Manager](https://image.ibb.co/gb4th7/task_manager.png)
+
+In addition to the "System Monitor" functionality, its possible see, through an interface, the active processes on the machine. The idea is to enable a more detailed view of what is being done.
+
 ***
 ## Data Extract<a name="extract"></a>
 ![Data Extract](https://image.ibb.co/i3n2aS/data_extraction.png)
