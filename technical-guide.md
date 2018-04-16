@@ -1,4 +1,4 @@
-# Structure of packages and files.
+# Structure of packages and some files.
 
 <ul>
 <li><b>moam</b>
