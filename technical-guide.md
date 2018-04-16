@@ -59,7 +59,9 @@
 <li><b>sms</b> //send sms</li>
 <li><b>sys</b> // system functions</li>
 <li><b>user</b> // user manager</li>
-<li><b>utils</b> // utils functions</li>
+<li><b>utils</b> // utils functions
+<ul><li><a href="https://github.com/brunom4ciel/moamanager/wiki/moam%5Clirbaries%5Ccore%5Cutils%5CUtils.php">Utils.php</a> // Utils class</li></ul>
+</li>
 </ul>
 
 </li>
