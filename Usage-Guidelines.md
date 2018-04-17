@@ -86,7 +86,7 @@ In addition to the "System Monitor" functionality, its possible see, through an 
 
 ***
 ## Data Extract<a name="extract"></a>
-![Data Extract](https://image.ibb.co/i3n2aS/data_extraction.png)
+![Data Extract](https://image.ibb.co/cwC2gn/Selection_002.png)
 
 Once the experiments have been processed, it is possible to extract various information from the output files in **Data Extraction**. In this way, the available options are:
 
