@@ -85,7 +85,7 @@ It provides information related to running scripts (e.g. start time and end time
 In addition to the "System Monitor" functionality, its possible see, through an interface, the active processes on the machine. The idea is to enable a more detailed view of what is being done.
 
 ***
-## Data Extract<a name="extract"></a>
+## Data Extraction<a name="extract"></a>
 ![Data Extract](https://image.ibb.co/cwC2gn/Selection_002.png)
 
 Once the experiments have been processed, it is possible to extract various information from the output files in **Data Extraction**. In this way, the available options are:
