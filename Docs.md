@@ -53,7 +53,7 @@ Types of documentation include:
 
 ## Architecture/Design
 
-![Architecture/Design](https://image.ibb.co/gvpRZx/pkg_moa.png)
+![Architecture/Design](https://image.ibb.co/eQ8dnS/pkg_moa.png)
 
 
 ## Technical 
