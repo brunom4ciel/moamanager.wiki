@@ -111,6 +111,9 @@ Memory: The amount of memory used in bytes per second (Bytes / s). If the number
 
 * Export File: defines the format for outputs to be saved in a file. The last two options (Save in file and Overwrite existing file), if selected, save the file to the location where the MOAManager is running (e.g., on a remote server).
 
+* Statistical Test: defines whether to perform the Shaffer statistical test automatically.
+
+
 ***
 ## Statistical Tests<a name="statistical"></a>
 ![Statistical Tests](https://image.ibb.co/cFaxaS/statistical_tests.png)
