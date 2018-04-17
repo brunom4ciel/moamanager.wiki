@@ -18,6 +18,7 @@
 <li><b>scripts</b> // script manager</li>
 <li><b>settings</b> // settings manager</li>
 <li><b>statistical</b> // statistical tests</li>
+<li><b>task_list</b> // display a list of active and inactive processes</li>
 <li><b>trash</b> // trash manager</li>
 <li><b>user</b></li>
 </ul>
