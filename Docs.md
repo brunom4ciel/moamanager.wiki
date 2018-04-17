@@ -54,7 +54,7 @@ Types of documentation include:
 ## Architecture/Design
 
 ![Architecture/Design](https://image.ibb.co/eQ8dnS/pkg_moa.png)
-
+![Diagram class](https://image.ibb.co/fF0DMn/moam_class.png)
 
 ## Technical 
 <a href="https://github.com/brunom4ciel/moamanager/wiki/technical-guide">Click here</a>
