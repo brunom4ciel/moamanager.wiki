@@ -1,6 +1,6 @@
 ## Welcome to the moamanager wiki!
 
-This site aims to be a comprehensive guide to MOAManager. We’ll cover topics such as getting your MOAManager up and running, creating and managing your Scripts, customizing the way running, and give you some advice on participating in the future development of MOAManager itself.
+This site aims to be a comprehensive guide to MOAManager. We’ll cover topics such as getting your MOAManager up and running, creating and managing your Scripts, customizing the way running and give you some advice on participating in the future development of MOAManager itself.
 
 ## Tool features
 
@@ -31,8 +31,7 @@ It is possible for each user to have one or more versions associated with his/he
 
 **Calculation of metrics for change detectors**: from the extraction performed on the output files, the MOAManager tool also calculates several metrics such as the confusion matrix components -- false positives (FP), false negatives (FN), true positives (TP), and true negatives (TN) -- precision, recall, F-Measure (F1 score), MCC, and the mean distance between the real drift positions and the detected positions (only on synthetic datasets).
 
-**Statistical calculations**: another available feature is the statistical calculations 
-for accuracy, run-time and memory usage. 
+**Statistical calculations**: another available feature is the statistical calculations for accuracy, run-time, and memory usage. 
 If the repetition facility has been used, the user can include their respective intervals, with _p_% of confidence. 
 Also, if there is a need to perform comparisons between different results (e.g., the accuracy of several methods), the user may choose to use the Wilcoxon signed ranks or the Friedman test. 
 In the latter, the tool also calculates the post-hoc tests using the methods of Bonferroni-Dunn, Nemenyi, Holm, Shaffer, and Bergmann-Hommel.
@@ -41,4 +40,4 @@ In the latter, the tool also calculates the post-hoc tests using the methods of 
 once the desired results are extracted, the user can choose to save them in the following formats: LaTeX, CSV, HTML or TXT. 
 
 ## Bug reports
-If you find an issue in the server please report it so that it can be fixed in a future release. The defects can be send e-mail.
+If you find an issue in the server please report it so that it can be fixed in a future release. The defects can send e-mail.
