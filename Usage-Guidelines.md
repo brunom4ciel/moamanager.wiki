@@ -32,14 +32,14 @@ Taking into account the possibility of more than one user sharing resources from
 ## File Manager<a name="file"></a>
 ![File Manager](https://image.ibb.co/n0WvvS/file_manager.png)
 
-On the File Manager page, it is possible view scripts, compress ZIP files, documents, and more. The features available in this environment are:
+On the File Manager page, it is possible to view scripts, compress ZIP files, documents, and more. The features available in this environment are:
 
 * Integrated Script Reader
 * Integrated Script Creator
 * Supports documents
 * Integrated Script Running
 * Copy, move and zip multiple files
-* Transfer files from your PC/Mac using upload
+* Transfer files from your PC/Mac using an upload
 * Create and extract ZIP files
 * Delete and restore files
 * Support backup files
@@ -97,9 +97,9 @@ Memory: The amount of memory used in bytes per second (Bytes / s). If the number
 
 * Memory: corresponds to the amount of memory used in bytes per second (Bytes/sec). If the number of repetitions is greater than or equal to 1, the memory output will be the average of the values of each repetition.
 
-* TP+FN+Others: returns, in a same line, the distance between the exact point of the drift and the detection of the method (in instances); the number of false negatives (FN), false positives (FP), true negatives (TN), and true positives (TP); precision; recall; MCC; and F1. If the number of repetitions defined is greater than or equal to 1, the drift distance will be the average of the distances. The FN, FP, TN and TP will be the sum of the detections of each repetition, with the other metrics (precision, recall, etc.) calculated from these sums.
+* TP+FN+Others: returns, in a same line, the distance between the exact point of the drift and the detection of the method (in instances); the number of false negatives (FN), false positives (FP), true negatives (TN), and true positives (TP); precision; recall; MCC; and F1. If the number of repetitions defined is greater than or equal to 1, the drift distance will be the average of the distances. The FN, FP, TN, and TP will be the sum of the detections of each repetition, with the other metrics (precision, recall, etc.) calculated from these sums.
 
-* Dist, FN, FP, TN, TP, Precision, Recall, MCC and F1: returns, individually, each of the features presented in the previous item. These individual options have been added to allow greater flexibility for the user in the data output.
+* Dist, FN, FP, TN, TP, Precision, Recall, MCC, and F1: returns, individually, each of the features presented in the previous item. These individual options have been added to allow greater flexibility for the user in the data output.
 
 * Confidence Interval: in the case where the number of repetitions of Accuracy, Timer and Memory is greater than or equal to 1, by checking this option, the final averages of these results will be accompanied by their respective intervals, with 95% confidence.
 
@@ -120,7 +120,7 @@ Memory: The amount of memory used in bytes per second (Bytes / s). If the number
 
 The functionality related to the calculation of the statistical tests will be available in the link **Statistical**, located in the main menu. To perform the test, the results of the experiments should be inserted in the related **text area**. Each column should contain the different results of the same method, while the rows should be related to the different datasets.
 
-After completing the **text area**, the next step is to select which post-test will be used if statistical differences are found in the Friedman test. The options available are: Shaffer, Nemenyi, Holm, Bonferroni-Dunn, and Bergmann-Hommel. It is important to note that the Bergmann-Hommel post-test, because it has an exponential computational complexity, is not recommenced when the number of methods to be compared is greater than eight. Finally, all tests are performed with 95% confidence.
+After completing the **text area**, the next step is to select which post-test will be used if statistical differences are found in the Friedman test. The options available are Shaffer, Nemenyi, Holm, Bonferroni-Dunn, and Bergmann-Hommel. It is important to note that the Bergmann-Hommel post-test, because it has an exponential computational complexity, is not recommended when the number of methods to be compared is greater than eight. Finally, all tests are performed with 95% confidence.
 
 ***
 ## Trash<a name="trash"></a>
@@ -134,7 +134,7 @@ After completing the **text area**, the next step is to select which post-test w
 ## Backup<a name="backup"></a>
 ![Backup](https://image.ibb.co/cGFNaS/backup.png)
 
-An Backup manager with simple user interface and with all the essential functionalities for a home or regular office user. It contains two modes, first for folders and a second one for files.
+A Backup manager with a simple user interface and with all the essential functionalities for a home or regular office user. It contains two modes, first for folders and the second one for files.
 
 ***
 
