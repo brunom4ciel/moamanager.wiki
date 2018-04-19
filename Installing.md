@@ -6,9 +6,9 @@
 > [Checking the installed](#checking)<br>
 > [Configuration](#configuration)<br>
 
-The quickest way to install MOAManager is through a distribution or using the  available installer. If not available, then we recommend the required packages.
+The quickest way to install MOAManager is through a distribution or using the available installer. If not available, then we recommend the required packages.
 
-Note that MOAManager requires MOA 2014 customized with moa.tasks.EvaluationPrequential.java modified. The setup install on linux-x86-installation.tar.gz below will automatically install MOAManager for you. In case they do not, read the “Installing MOAManager” section below.
+Note that MOAManager requires MOA 2014 customized with moa.tasks.EvaluationPrequential.java modified. The setup installs on Linux-x86-installation.tar.gz below will automatically install MOAManager for you. In case they do not, read the “Installing MOAManager” section below.
 
 ## Distributions
 <a name="distributions"></a>
@@ -73,7 +73,7 @@ Decompress all files from Friedman in /opt/moamanager/friedman
 ## Checking the software
 <a name="checking"></a>
 
-Open http://localhost/moamanager/ in a browser. If successfully it will present the welcome page.
+Open http://localhost/moamanager/ in a browser. If successful it will present the welcome page.
 
 ![image](https://image.ibb.co/cjNDKn/Screen_Shot_2018_03_27_at_12_26_46.png)
 
