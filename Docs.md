@@ -45,7 +45,8 @@ A short introduction to MOA concepts, and to MOAManager itself, is also availabl
 <a href="https://github.com/brunom4ciel/moamanager/wiki/technical-guide">technical guide</a>.
 
 ## End user 
-<a href="https://github.com/brunom4ciel/moamanager/wiki/Usage-Guidelines">Click here</a>
+The concepts page, which provides a very light overview of how MOAManager works 
+<a href="https://github.com/brunom4ciel/moamanager/wiki/Use-Guide">use guide</a>.
 
 
 
