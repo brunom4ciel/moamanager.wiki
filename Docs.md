@@ -41,7 +41,9 @@ The following is an overview of the types of information available:
 ![Diagram class](https://image.ibb.co/fF0DMn/moam_class.png)
 
 ## Technical 
-<a href="https://github.com/brunom4ciel/moamanager/wiki/technical-guide">Click here</a>
+A short introduction to MOA concepts, and to MOAManager itself, is also available in the 
+<a href="https://github.com/brunom4ciel/moamanager/wiki/technical-guide">technical guide</a>.
+
 ## End user 
 <a href="https://github.com/brunom4ciel/moamanager/wiki/Usage-Guidelines">Click here</a>
 
