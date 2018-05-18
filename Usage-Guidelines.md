@@ -108,7 +108,7 @@ Once the experiments have been processed, it is possible to extract various info
 
 * Result Data: defines the format in which the data output will be displayed in the browser HTML, TXT, or LaTeX.
 
-* Export File: defines the format for outputs to be saved in a file. The last two options (Save in file and Overwrite existing file), if selected, save the file to the location where the MOAManager is running (e.g., on a remote server).
+* Export File: permits the outputs to be saved in a file. In the location where the MOAManager is running (e.g., on a remote server).
 
 * Statistical Test: defines whether to perform the Shaffer statistical test automatically.
 
@@ -117,7 +117,7 @@ Once the experiments have been processed, it is possible to extract various info
 ## Statistical Tests<a name="statistical"></a>
 ![Statistical Tests](https://image.ibb.co/cFaxaS/statistical_tests.png)
 
-The functionality related to the calculation of the statistical tests will be available in the link **Statistical**, located in the main menu. To perform the test, the results of the experiments should be inserted in the related **text area**. Each column should contain the different results of the same method, while the rows should be related to the different datasets.
+To perform the test, the results of the experiments should be inserted in the related **text area**. Each column should contain the different results of the same method, while the rows should be related to the different datasets.
 
 After completing the **text area**, the next step is to select which post-test will be used if statistical differences are found in the Friedman test. The options available are Shaffer, Nemenyi, Holm, Bonferroni-Dunn, and Bergmann-Hommel. It is important to note that the Bergmann-Hommel post-test, because it has an exponential computational complexity, is not recommended when the number of methods to be compared is greater than eight. Finally, all tests are performed with 95% confidence.
 
@@ -125,9 +125,9 @@ After completing the **text area**, the next step is to select which post-test w
 ## Trash<a name="trash"></a>
 ![Trash](https://image.ibb.co/f5EFvS/trash.png)
 
-* Move a file to the trash - To remove a file from your Drive, put it in your trash. The file will stay there until you empty your trash. When you put a file in the trash.
+* Move a file to the trash - removes a file from your Drive, and puts it in your trash. The file will stay there until you empty your trash.
 * Empty your trash - You can permanently delete an individual file or empty your entire trash.
-* Recover a file from the trash - If there’s a file in your trash you want to keep, put it back in "My Workspace.".
+* Recover a file from the trash - restores a file from and your trash you want to keep, put it back in "My Workspace.".
 
 ***
 ## Backup<a name="backup"></a>
