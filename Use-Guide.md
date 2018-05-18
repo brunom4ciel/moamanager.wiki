@@ -101,7 +101,7 @@ Once the experiments have been processed, it is possible to extract various info
 
 * Confidence Interval: in the case where the number of repetitions of Accuracy, Timer and Memory is greater than 1 and this option is seletected, the final averages of all the results will include their confidence intervals, with 95% respective.
 
-* Breaking Line(s): in extraction all user-defined metrics are collected by the tool and stored in a vector-type data structure, the line break feature allows inserting a line break in the data view, and it is possible to get a matrix-type.
+* Breaking Line(s): in extraction all user-defined metrics are collected by the tool and stored in a vector. The line break feature allows inserting line breaks in the data view, creating tables.
 
 * Decimal Separator: this functionality, permits choosing which decimal separator to use in the data (e.g., point[.] or comma[,]).
 
