@@ -107,7 +107,7 @@ Once the experiments have been processed, it is possible to extract various info
 
 * Result Data: defines the format in which the data output will be displayed in the browser HTML, TXT, or LaTeX.
 
-* Export File: permits the outputs to be saved in a file in the location where the MOAManager is running (e.g., on a remote server). Using the last two options (Save in file and Overwrite existing file).
+* Export File: permits the outputs to be saved in a file in the location where the MOAManager is running (e.g., on a remote server), using the last two options (Save in file and Overwrite existing file).
 
 * Statistical Test: defines whether to perform the Shaffer statistical test automatically.
 
