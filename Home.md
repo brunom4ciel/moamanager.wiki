@@ -45,4 +45,4 @@ In the latter, the tool also calculates the post-hoc tests using the methods of 
 once the desired results are extracted, the user can choose to save them in the following formats: LaTeX, CSV, HTML or TXT. 
 
 ## Bug reports
-If you find an issue in the tool please report it so that it can be fixed in a future release. The defects can send e-mail to bifm@cin.ufpe.br.
+If you find an issue with the tool, please report it so that it can be fixed in a future release. The defects can send email to bifm@cin.ufpe.br.  
