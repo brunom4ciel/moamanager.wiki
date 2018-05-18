@@ -2,17 +2,17 @@
 > [Distributions](#distributions)<br>
 > [Required components](#required)<br>
 > [Installing MOAManager](#install)<br>
-> [Setting environment](#environment) <br>
-> [Checking the installed](#checking)<br>
+> [Setting up environment](#environment) <br>
+> [Checking the software](#checking)<br>
 > [Configuration](#configuration)<br>
 
 The quickest way to install MOAManager is through a distribution or using the available installer. If not available, then we recommend the required packages.
 
-Note that MOAManager requires MOA 2014 customized with moa.tasks.EvaluationPrequential.java modified. The setup installs on Linux-x86-installation.tar.gz below will automatically install MOAManager for you. In case they do not, read the “Installing MOAManager” section below.
+Note that MOAManager requires MOA 2014 customized with he modified moa.tasks.EvaluationPrequential.java. The setup installs on Linux-x86-installation.tar.gz below will automatically install MOAManager for you. In case they do not, read the “Installing MOAManager” section below.
 
 ## Distributions
 <a name="distributions"></a>
-The preferred option for installing MOAManager is with the automatic setup install on operating system Ubuntu.
+The preferred option for installing MOAManager is using the automatic setup installing on Ubuntu operating system.
 
 ## Required components
 <a name="required"></a>
@@ -37,7 +37,7 @@ Decompress all files from linux-x86-install.tar.gz in /home/[user folder]/moaman
 > cd /home/[user folder]/moamanager/<br>
 > sudo sh install-setup.sh
 
-## Setting environment
+## Setting up environment
 <a name="environment"></a>
 
 Required directory and permission 0777:<br>
