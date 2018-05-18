@@ -20,7 +20,7 @@
 ![Password Reset](https://image.ibb.co/eNiHaS/password_reset.png)
 ![login](https://image.ibb.co/cOBdFS/login.png)
 
-Each user has his/her own account with customized directories for scripts, files, backups, and trash bin, independent from those of other users. For this, it is necessary to register in the MOAManager, informing a user and a password. In case of loss/forgetting of the password, it is possible to recover it informing the registered e-mail.
+Each user has his/her account with customized directories for scripts, files, backups, and trash bin, independent from those of other users. For this, it is necessary to register in the MOAManager, creating a user and a password. In case of loss/forgetting of the password, it is possible to recover it informing the registered e-mail.
 
 ***
 ## System Monitor<a name="monitor"></a>
@@ -52,14 +52,14 @@ On the File Manager page, it is possible to view scripts, compress ZIP files, do
 
 Experiments can be configured to be run on MOA. For this, the user must select the evaluation methodology, the base classifier(s), the change detection method(s), and the dataset(s). In the latter, if the user chooses to use an artificial dataset, it is possible to specify the specific dataset generator(s), the size (in instances), the number of drifts, and the width of the drifts. If the user chooses a real-world dataset, the file location must be specified to be included in the command.
 
-In addition to the generation of MOA commands (previous paragraph), MOAManager offers the option to repeat them **n** times, varying the seeds of the datasets, automatically calculating the confidence intervals of accuracy, memory usage, and run-time of each script. It is important to note that this option is only available for artificial datasets.
+In addition to the generation of MOA commands, MOAManager offers the option to repeat them **n** times, varying the seeds of the datasets, automatically calculating the confidence intervals of accuracy, memory usage, and run-time of each script. It is important to note that this option is only available for artificial datasets.
 
 ***
 
 ## Script Manager<a name="script_manager"></a>
 ![Script Manager](https://image.ibb.co/mxFc9n/script_manager.png)
 
-MOAManager allows you to manage scripts created through an interface. Thus, various actions can be performed, including creating/deleting files and directories, compress/decompress files, and executing one or more scripts.
+MOAManager also allows the user to manage scripts created through an interface. Thus, various actions can be performed, including creating/deleting files and directories, compressing/decompressing files, and executing one or more scripts.
 
 ***
 
@@ -76,7 +76,7 @@ Finally, before starting an execution script, MOAManager allows the user to spec
 ## Task Report<a name="report"></a>
 ![Task Report](https://image.ibb.co/kgneN7/task_report.png)
 
-It provides information related to running scripts (e.g. start time and end time), and stores possible failures that may occur (saved in log files).
+It provides information related to running scripts (e.g., start time and end time), and also stores in a log file information on failures that may have occurred.
 
 ***
 ## Task Manager<a name="task_manager"></a>
