@@ -1,4 +1,6 @@
 ## Welcome to the moamanager wiki!
+Beginners are strongly recommended to read these two pages first [Docs](https://github.com/brunom4ciel/moamanager/wiki/Docs):
+
 
 This site aims to be a comprehensive guide to MOAManager. We cover topics such as getting and your MOAManager up and running, creating and managing your Scripts, customizing the tool. Also, we give you some advice on how to participate in the future development of MOAManager.
 
