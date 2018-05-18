@@ -116,7 +116,7 @@ Once the experiments have been processed, it is possible to extract various info
 ## Statistical Test<a name="statistical"></a>
 ![Statistical Test](https://image.ibb.co/h5M3RJ/Selection_016.png)
 
-To perform the test, the results of the experiments should be inserted in the related **text area**. Each column should contain the different results of the same method, while the rows should be related to the different datasets.
+To perform the statistical test, the results of the experiments should be inserted in the related **text area**. Each column should contain the different results of the same method, while the rows should be related to the different datasets.
 
 After completing the **text area**, the next step is to select which post-test will be used if statistical differences are found in the Friedman test. The options available are Shaffer, Nemenyi, Holm, Bonferroni-Dunn, and Bergmann-Hommel. It is important to note that the Bergmann-Hommel post-test, because it has an exponential computational complexity, is not recommended when the number of methods to be compared is greater than eight. Finally, all tests are performed with 95% confidence.
 
