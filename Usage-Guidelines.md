@@ -36,7 +36,6 @@ On the File Manager page, it is possible to view scripts, compress ZIP files, do
 
 * Integrated Script Reader
 * Integrated Script Creator
-* Supports documents
 * Integrated Script Running
 * Copy, move and zip multiple files
 * Transfer files from your PC/Mac using an upload
@@ -108,7 +107,7 @@ Once the experiments have been processed, it is possible to extract various info
 
 * Result Data: defines the format in which the data output will be displayed in the browser HTML, TXT, or LaTeX.
 
-* Export File: permits the outputs to be saved in a file. In the location where the MOAManager is running (e.g., on a remote server).
+* Export File: permits the outputs to be saved in a file in the location where the MOAManager is running (e.g., on a remote server). Using the last two options (Save in file and Overwrite existing file).
 
 * Statistical Test: defines whether to perform the Shaffer statistical test automatically.
 
