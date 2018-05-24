@@ -48,7 +48,7 @@ Required directory and permission 0777:<br>
 ---------exec<br>
 ---------workspace<br>
 
-Decompress all files from MOAManager in /var/www/html/moamanager
+MOAManager in /var/www/html/moamanager
 
 <br>
 /opt<br>
@@ -62,6 +62,19 @@ Decompress all files from MOAManager in /var/www/html/moamanager
 ---------/friedman-test<br>
 ------------bin<br>
 ------------src<br>
+
+
+Apache settings
+
+sudo nano /etc/apache2/sites-enabled/000-default.conf 
+
+php_value upload_max_filesize 200000M
+
+php_value post_max_size 200000M
+
+php_value memory_limit 999M
+
+
 
 ## Checking the software
 <a name="checking"></a>
