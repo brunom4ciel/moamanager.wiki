@@ -34,8 +34,8 @@ Links to software dependencies downloads:
 
 Decompress all files from linux-x86-install.tar.gz in /home/[user folder]/moamanager/
 
-> cd /home/[user folder]/moamanager/<br>
-> sudo sh install-setup.sh
+:~$ git clone https://github.com/brunom4ciel/moamanager/
+:~$ sudo sh moamanager/setup/setup.sh
 
 ## Setting up environment
 <a name="environment"></a>
