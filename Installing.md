@@ -32,8 +32,9 @@ Links to software dependencies downloads:
 ## Installing MOAManager
 <a name="install"></a>
 
-:~$ git clone https://github.com/brunom4ciel/moamanager/
-:~$ sudo sh moamanager/setup/setup.sh
+> git clone https://github.com/brunom4ciel/moamanager/
+
+> sudo sh moamanager/setup/setup.sh
 
 ## Setting up environment
 <a name="environment"></a>
