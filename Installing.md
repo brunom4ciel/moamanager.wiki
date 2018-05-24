@@ -60,15 +60,10 @@ Decompress all files from MOAManager in /var/www/html/moamanager
 ---------/src<br>
 ---------/lib<br>
 ---------/datasets<br>
-------/friedman<br>
----------bin<br>
----------src<br>
-
-Decompress all files from MOA in /opt/moamanager/moa
-
-and 
-
-Decompress all files from Friedman in /opt/moamanager/friedman
+------/statistical<br>
+---------/friedman-test<br>
+------------bin<br>
+------------src<br>
 
 ## Checking the software
 <a name="checking"></a>
