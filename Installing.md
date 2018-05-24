@@ -33,6 +33,7 @@ Links to software dependencies downloads:
 <a name="install"></a>
 
 > git clone https://github.com/brunom4ciel/moamanager/
+>
 > sudo sh moamanager/setup/setup.sh
 
 ## Setting up environment
