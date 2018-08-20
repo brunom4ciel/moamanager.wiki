@@ -8,7 +8,7 @@
 
 The quickest way to install MOAManager is through a distribution or using the available installer. If not available, then we recommend the required packages.
 
-Note that MOAManager requires MOA 2014 customized with he modified moa.tasks.EvaluationPrequential.java. The setup installs on Linux-x86-installation.tar.gz below will automatically install MOAManager for you. In case they do not, read the “Installing MOAManager” section below.
+Note that MOAManager requires MOA 2014 customized with he modified moa.tasks.EvaluationPrequential.java. The setup installs on setup.sh below will automatically install MOAManager for you. In case they do not, read the “Installing MOAManager” section below.
 
 ## Distributions
 <a name="distributions"></a>
@@ -32,9 +32,17 @@ Links to software dependencies downloads:
 ## Installing MOAManager
 <a name="install"></a>
 
+enter the command below into the terminal.
+
 > git clone https://github.com/brunom4ciel/moamanager/
->
+
+![](https://image.ibb.co/gcCutK/Selection_001_2018082010_58_58.png)
+
+enter the command below into the terminal.
+
 > sudo sh moamanager/setup/setup.sh
+
+![](https://image.ibb.co/eL7Nfz/bruno_android_s2309_001_2018082011_01_01.png)
 
 ## Setting up environment
 <a name="environment"></a>
