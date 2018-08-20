@@ -2,6 +2,7 @@
 > [Distributions](#distributions)<br>
 > [Required components](#required)<br>
 > [Installing MOAManager](#install)<br>
+> [Update latest code MOAManager](#update)<br>
 > [Setting up environment](#environment) <br>
 > [Checking the software](#checking)<br>
 > [Configuration](#configuration)<br>
@@ -43,6 +44,19 @@ enter the command below into the terminal.
 > sudo sh moamanager/setup/setup.sh
 
 ![](https://image.ibb.co/eL7Nfz/bruno_android_s2309_001_2018082011_01_01.png)
+
+## Update MOAManager
+<a name="update"></a>
+
+> git clone https://github.com/brunom4ciel/moamanager/
+
+![](https://image.ibb.co/gcCutK/Selection_001_2018082010_58_58.png)
+
+enter the command below into the terminal.
+
+> sudo sh moamanager/setup/update-latest.sh
+
+![](https://image.ibb.co/e3oHVz/bruno_android_s2309_tmp_001_2018082011_51_16.png)
 
 ## Setting up environment
 <a name="environment"></a>
