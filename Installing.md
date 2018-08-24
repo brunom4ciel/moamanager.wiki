@@ -45,7 +45,7 @@ enter the command below into the terminal.
 
 ![](https://image.ibb.co/eL7Nfz/bruno_android_s2309_001_2018082011_01_01.png)
 
-## Update MOAManager
+## Update latest code MOAManager
 <a name="update"></a>
 
 > git clone https://github.com/brunom4ciel/moamanager/
