@@ -1,6 +1,6 @@
 In this section, we outline the MOAManager past and future development.
 
-Created in 2015 within the doctoral research project of Bruno Maciel, a Ph.D. student supervised by Prof. Roberto Barros (UFPE). The main goal MOAManager is to be a tool of productivity for the execution of scripts using MOA and, for data analysis.
+Created in 2015 within the doctoral research project of Bruno Maciel, a Ph.D. student supervised by Prof. Roberto Barros (UFPE). The main goal of MOAManager is to be a tool of productivity for the execution of scripts using MOA and for data analysis.
 
 MOAManager runs on top of PHP, which provides a scalable and fault-tolerant foundation. MOAManager was designed to contribute to a wider stream environment ecosystem.
 
